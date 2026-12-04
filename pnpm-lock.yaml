@@ -234,8 +234,8 @@ catalogs:
       specifier: ^4.23.15
       version: 4.23.15
     valibot:
-      specifier: ^1.5.0
-      version: 1.5.0
+      specifier: ^1.6.0
+      version: 1.6.0
     vite:
       specifier: npm:@voidzero-dev/vite-plus-core@8.4.0
       version: 8.4.0
@@ -360,7 +360,7 @@ importers:
         version: 28.0.0
       valibot:
         specifier: 'catalog:'
-        version: 1.5.0(typescript@6.0.3)
+        version: 1.6.0(typescript@6.0.3)
     devDependencies:
       '@bemedev/dev-utils':
         specifier: 'catalog:'
@@ -2265,8 +2265,8 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  valibot@1.5.0:
-    resolution: {integrity: sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ==}
+  valibot@1.6.0:
+    resolution: {integrity: sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ==}
     peerDependencies:
       typescript: 6.0.3
     peerDependenciesMeta:
@@ -2403,7 +2403,7 @@ snapshots:
       edit-json-file: 1.8.1
       ts-morph: 28.0.0
       typescript: 6.0.3
-      valibot: 1.5.0(typescript@6.0.3)
+      valibot: 1.6.0(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
@@ -3821,7 +3821,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  valibot@1.5.0(typescript@6.0.3):
+  valibot@1.6.0(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 

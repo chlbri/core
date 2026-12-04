@@ -146,7 +146,7 @@ describe('#06 => recursive exports', () => {
   });
 
   test('#02 => reports the re-export source file', () => {
-    expect(findExport('reexported').filePath).toBe(
+    expect(realpathSync(findExport('reexported').filePath)).toBe(
       realpathSync(join(directory, 'helper.ts')),
     );
   });
@@ -165,7 +165,7 @@ describe('#06 => recursive exports', () => {
   });
 
   test('#05 => reports the star re-export source file', () => {
-    expect(findExport('deepValue').filePath).toBe(
+    expect(realpathSync(findExport('deepValue').filePath)).toBe(
       realpathSync(join(directory, 'deep.ts')),
     );
   });
