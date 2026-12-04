@@ -4,13 +4,19 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "p-q": "pretty-quick",
+    "posttest": "vp fmt",
     "rimraf": "vp dlx rimraf -rf",
+    "rm:lib": "vp dlx rimraf ./lib",
     "test": "vp test run",
+    "test:coverage": "vp test run --coverage",
     "test:only": "vp test run",
+    "test:watch": "vp test",
     "_ci": "vp run test"
   },
   "devDependencies": {
     "@bemedev/core": "workspace:^",
+    "@bemedev/dev-utils": "catalog:",
     "@types/shelljs": "catalog:",
     "shelljs": "catalog:",
     "typescript": "catalog:",

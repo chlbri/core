@@ -6,6 +6,28 @@
 <details>
 <summary>
 
+## **[2.1.0] - 04/12/2026** => _12:23_
+
+</summary>
+
+- Add: `expandFn.typed` and the `GetObject`, `TypedArgs`, `ExpandFn_F` utility types
+  to build typed cast helpers
+- Add: Exported `OnlyFn` and `EmptyO` utility types
+- Add: Dedicated `packages/__tests__/core` workspace package covering every runtime
+  helper, inner function and type-level helper of the library
+- Docs: Document the test package and the public utility exports in the README
+- Refactor: Include `package.json` in the published `files` and add `size-limit`
+  budgets
+- Refactor: Add `publish:first` and `p-q` scripts
+- <u>Tests: **_4,511 passing_** (584 files, 100% module reachability)</u>
+
+</details>
+
+<br/>
+
+<details>
+<summary>
+
 ## **[2.0.0] - 25/11/2026** => _12:32_
 
 </summary>

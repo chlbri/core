@@ -1,0 +1,10 @@
+import fn from '#core/features/common/castings/is/notDefined';
+
+describe('#01 => is not defined', () => {
+  test('#01 => rejects null', () => expect(fn(null)).toBe(false));
+  test('#02 => rejects undefined', () => expect(fn(undefined)).toBe(false));
+  test('#03 => accepts a number', () => expect(fn(1)).toBe(true));
+  test('#04 => accepts an empty string', () => expect(fn('')).toBe(true));
+  test('#05 => accepts false', () => expect(fn(false)).toBe(true));
+  test('#06 => accepts zero', () => expect(fn(0)).toBe(true));
+});

@@ -1,11 +1,19 @@
 import { globSync } from 'fs';
 import { basename, dirname, join, relative } from 'path';
+
 import type { SizeLimitConfig } from 'size-limit';
 
 const root = import.meta.dirname;
 const limit = '10 kB';
 
-const GLOBS = ['packages/core/lib/**/*.js', 'packages/core/lib/**/*.d.ts'];
+const GLOBS = [
+  'packages/*/lib/**/*.js',
+  'packages/*/lib/**/*.d.ts',
+  'packages/utils/*/lib/**/*.js',
+  'packages/utils/*/lib/**/*.d.ts',
+  'packages/plugins/*/lib/**/*.js',
+  'packages/plugins/*/lib/**/*.d.ts',
+];
 
 const files = GLOBS.map(g => globSync(join(root, g)))
   .flat()

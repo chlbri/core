@@ -1,0 +1,21 @@
+{
+  "name": "@bemedev/core-tests",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "posttest": "vp fmt",
+    "test": "vp test run",
+    "test:coverage": "vp test run --coverage",
+    "test:only": "vp test run",
+    "test:watch": "vp test",
+    "_ci": "vp run test"
+  },
+  "devDependencies": {
+    "@bemedev/core": "workspace:^",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
+  }
+}

@@ -1,0 +1,17 @@
+import by from '#core/features/objects/typings/pick/deep/by';
+
+describe('#01 => typings pick deep by', () => {
+  test('#01 => keeps a value-typed property', () =>
+    expectTypeOf(by<{ a: 1; b: 'x' }, [1]>({ a: 1, b: 'x' }, 1)).toEqualTypeOf<{
+      a: 1;
+    }>());
+
+  test('#02 => keeps every matching property', () =>
+    expectTypeOf(by<{ a: 1; b: 1 }, [1]>({ a: 1, b: 1 }, 1)).toEqualTypeOf<{
+      a: 1;
+      b: 1;
+    }>());
+
+  test('#03 => keeps nothing without values', () =>
+    expectTypeOf(by<{ a: 1 }, []>({ a: 1 })).toEqualTypeOf<{}>());
+});

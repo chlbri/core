@@ -20,7 +20,16 @@ export default defineConfig({
     trailingComma: 'all',
     useTabs: false,
     vueIndentScriptAndStyle: true,
-    ignorePatterns: ['node_modules', 'publish', 'publish_npm', 'lib'],
+    ignorePatterns: [
+      'node_modules',
+      'publish',
+      'publish_npm',
+      'lib',
+      '**/routeTree.gen.ts',
+      '**/.output/**',
+      '**/.nitro/**',
+      '**/.tanstack/**',
+    ],
   },
 
   lint: {
@@ -36,8 +45,19 @@ export default defineConfig({
       '**/lib',
       '**/publish_npm',
       '**/*.typegen.ts',
+      '**/*.gen.ts',
       '**/*.test-d.ts',
       '**/libs/bemedev/*',
+      'apps/**/android/**',
+      'apps/**/ios/**',
+      'apps/**/macos/**',
+      'apps/**/Pods',
+      'apps/**/windows/**',
+      'apps/**/.expo/**',
+      '**/.expo',
+      '**/.output/**',
+      '**/.nitro/**',
+      '**/.tanstack/**',
       '.agents/**',
       '**/*.mjs',
       '**/*.js',
@@ -160,10 +180,11 @@ export default defineConfig({
   run: {
     tasks: {
       'test:only': {
-        command: 'vp test --silent',
+        command: 'VSCODE_NONCE= COPILOT_DEBUG_NONCE= vp test --silent',
 
         cache: {
           input: [
+            '**/vitest.setup.ts',
             '**/vite.config.ts',
             'packages/core/src/**/*.ts',
             'packages/__tests__/*/src/**/*.ts',
@@ -179,7 +200,13 @@ export default defineConfig({
         command: 'size-limit --silent',
 
         cache: {
-          input: ['.size-limit.ts', 'packages/core/lib/**', '!**/.DS_Store'],
+          input: [
+            '.size-limit.ts',
+            'packages/core/lib/**',
+            'packages/utils/*/lib/**',
+            'packages/plugins/*/lib/**',
+            '!**/.DS_Store',
+          ],
           output: [],
         },
       },
@@ -209,6 +236,7 @@ export default defineConfig({
     typecheck: { enabled: true, ignoreSourceErrors: true },
     env: { NODE_ENV: 'test' },
     clearMocks: false,
+    globalSetup: ['./vitest.setup.ts'],
 
     coverage: {
       enabled: true,
@@ -218,13 +246,29 @@ export default defineConfig({
         ...defaultExclude,
         '**/index.ts',
         '**/types.ts',
+        '**/*.example.ts',
         '**/*.types.ts',
+        '**/*.fixtures.ts',
+        '**/fixtures/**',
+        '**/*.machine.ts',
+        '**/*.fsm.ts',
+        '**/experimental.ts',
+        '**/src/utils/nothing.ts',
+        '**/fixtures.ts',
+        '**/libs/bemedev/**/*',
+        '**/fixture.ts',
+        '**/*.fixture.ts',
+        '**/test.ts',
+        '**/src/core/helpers/**',
+        '**/vitest.setup.ts',
+        '**/lib/_virtual/**',
         '**/*.test-d.ts',
       ],
     },
 
     projects: [
       'packages/core/vite.config.ts',
+      'packages/__tests__/core/vite.config.ts',
       'packages/__tests__/project1/vite.config.ts',
     ],
   },

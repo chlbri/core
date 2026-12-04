@@ -48,6 +48,7 @@ export default defineConfig(({ mode }) => ({
             '!**/*.test.ts',
             '!**/*.test-d.ts',
             '!**/*.gen.ts',
+            '!**/.DS_Store',
           ],
 
           output: ['lib/**', '!**/.DS_Store'],
@@ -56,8 +57,10 @@ export default defineConfig(({ mode }) => ({
 
       codegen: {
         command: 'vp exec codebase -x "src/**/*.test-d.ts" -x "src/scripts/**/*"',
-
-        cache: { input: ['src/**', '!**/*.test-d.ts'], output: ['.codebase.json'] },
+        cache: {
+          input: ['src/**', '!**/*.test-d.ts', '!**/.DS_Store'],
+          output: ['.codebase.json'],
+        },
       },
     },
   },

@@ -767,3 +767,6 @@ export interface StateValueMap {
  * @template T - Type to identify.
  */
 export type Identitfy<T> = T extends object ? T & { __id: string } : T;
+
+// oxlint-disable-next-line typescript/no-empty-object-type
+export type EmptyO = {};

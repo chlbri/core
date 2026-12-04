@@ -1,6 +1,6 @@
 {
   "name": "@bemedev/core",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "The core library of @bemedev, providing essential functionalities and utilities for the Bemedev ecosystem.",
   "keywords": [
     "@bemedev",
@@ -39,7 +39,8 @@
     "core": "lib/scripts/cli/index.js"
   },
   "files": [
-    "lib"
+    "lib",
+    "package.json"
   ],
   "type": "module",
   "main": "lib/index.js",
@@ -58,8 +59,10 @@
     "lint:fix": "vp lint --fix",
     "lint:watch": "onchange --await-write-finish 1500 -d 10000 -v \"**/*.ts\" -- vp run lint",
     "manifest": "vpx src/scripts/manifest/generate.ts",
+    "p-q": "pretty-quick",
     "posttest": "vp fmt",
     "pretest": "vp run build",
+    "publish:first": "vp run pretest && pnpm publish --access public --no-git-checks",
     "rinit": "vp run rm && vp run config",
     "rinit:off": "vp run rm && vp run config:off",
     "rimraf": "vp dlx rimraf -rf",
@@ -81,15 +84,27 @@
   },
   "devDependencies": {
     "@bemedev/dev-utils": "catalog:",
+    "@size-limit/file": "catalog:",
     "@types/edit-json-file": "catalog:",
     "@types/node": "catalog:",
     "@vitest/coverage-v8": "catalog:",
     "@vitest/ui": "catalog:",
     "onchange": "catalog:",
+    "size-limit": "catalog:",
     "typescript": "catalog:",
     "vite-plus": "catalog:",
     "vitest": "catalog:"
   },
+  "size-limit": [
+    {
+      "path": "lib/**/*.js",
+      "limit": "10kb"
+    },
+    {
+      "path": "lib/**/*.d.ts",
+      "limit": "10kb"
+    }
+  ],
   "engines": {
     "node": ">=24"
   }

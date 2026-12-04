@@ -1,0 +1,4 @@
+{
+  "buildCommand": "vp run -r pack",
+  "packages": [{ "name": "@bemedev/core", "dir": "packages/core" }]
+}

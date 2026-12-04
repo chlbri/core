@@ -46,4 +46,4 @@ A test is `SINGLE` when `len(indent + inline_form) <= 75`.
 
 Run this before editing a test file whenever you need to determine the correct format
 for new or refactored `test()` calls (see
-`.github/instructions/organize-tests.instructions.md` § 3).
+`.agents/instructions/organize-tests.instructions.md` § 3).

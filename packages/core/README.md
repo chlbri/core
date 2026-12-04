@@ -89,6 +89,9 @@ import { init, softInit, add, remove, lift, destroy } from '@bemedev/core';
 // Initialize the analysis configuration
 await init({ root: '.bemedev' });
 
+// Recreate the analysis folders without resetting the file list
+softInit();
+
 // Add files to the tracking list
 await add({ files: ['src/index.ts', 'src/utils.ts'] });
 
@@ -101,6 +104,54 @@ await lift({ exceptions: ['src/exclude-me.ts'] });
 // Clean up analysis files
 destroy();
 ```
+
+<br/>
+
+## Utilities
+
+The package also exposes the building blocks used to create typed casts, guards and
+type-only helpers.
+
+| Export              | Description                                                               |
+| ------------------- | ------------------------------------------------------------------------- |
+| `identity`          | Returns its argument unchanged while exposing a chosen return type.       |
+| `_unknown`          | Casts a value to `T` without validation.                                  |
+| `castFn`            | Builds an identity cast for `T` with `forceCast` and `dynamic`.           |
+| `typeFn`            | Builds a type-only helper for `T` (`is`, `type`, `forceCast`, `dynamic`). |
+| `expandFn`          | Attaches typed members to a function; `expandFn.typed` keeps signatures.  |
+| `mergeIs`           | Builds a guard accepting any of the given values.                         |
+| `isFn`              | Builds a guard comparing `typeof value` with a literal.                   |
+| `isTypeFn`          | Builds a guard for one of the primitive type names.                       |
+| `isInstance`        | Builds an `instanceof` guard.                                             |
+| `isPlainObject`     | Checks that a value is a plain object.                                    |
+| `isPrimitive`       | Checks that a value is a primitive.                                       |
+| `isPrimitiveObject` | Checks a nested container of primitives.                                  |
+| `PRIMITIVES`        | Runtime names of the JavaScript primitive types.                          |
+
+```typescript
+import { castFn, identity, isFn, isPrimitive } from '@bemedev/core';
+
+const string = castFn<string>()({ is: isFn('string') });
+
+string('hello');
+string.is('hello');
+isPrimitive(42);
+identity<number>(1);
+```
+
+<br/>
+
+## Testing
+
+The library is tested from the dedicated `packages/__tests__/core` workspace package.
+The suite covers every runtime helper, inner function and type-level helper.
+
+```bash
+pnpm --filter @bemedev/core-tests test
+```
+
+Run the type-level assertions with the same command; the project typechecks every
+`*.test-d.ts` file.
 
 <br/>
 

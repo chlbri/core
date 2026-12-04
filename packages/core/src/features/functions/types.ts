@@ -190,3 +190,5 @@ export type ResultFrom<T> = T extends [
 ]
   ? Fn<Args, Promise<GetResult<Cb>>>
   : never;
+
+export type OnlyFn<T extends Fn> = { (...args: Parameters<T>): ReturnType<T> };
