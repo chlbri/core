@@ -1,4 +1,6 @@
-import add from '#core/features/strings/castings/add';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const add = _castings.strings.add;
 
 describe('#01 => add', () => {
   test('#01 => returns the value unchanged by default', () => {

@@ -1,6 +1,11 @@
-import type { Primitive, PrimitiveObject } from '#core/features/common/types';
-import fn from '#core/features/common/typings/primitive/all';
-import object from '#core/features/common/typings/primitive/object';
+import type {
+  Primitive,
+  PrimitiveObject,
+} from '@bemedev/core/lib/features/common/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.primitive;
+const object = _typings.common.primitive.object;
 
 describe('#01 => typings primitive all', () => {
   test('#01 => main yields Primitive', () =>

@@ -1,5 +1,7 @@
-import primitive from '#core/features/objects/typings/primitive';
-import type { PrimitiveObjectMap } from '#types';
+import type { PrimitiveObjectMap } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const primitive = _typings.objects.primitive;
 
 describe('#01 => typings primitive', () => {
   test('#01 => yields a primitive object map', () =>

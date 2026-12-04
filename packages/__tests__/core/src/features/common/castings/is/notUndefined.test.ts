@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/is/notUndefined';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.is.notUndefined;
 
 describe('#01 => is not undefined', () => {
   test('#01 => rejects undefined', () => expect(fn(undefined)).toBe(false));

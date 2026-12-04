@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/date/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.date;
 
 describe('#01 => date all', () => {
   const value = new Date('2020-01-01');

@@ -1,4 +1,6 @@
-import type from '#core/features/strings/castings/type';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const type = _castings.strings.type;
 
 describe('#01 => type', () => {
   test('#01 => references the String constructor', () => {

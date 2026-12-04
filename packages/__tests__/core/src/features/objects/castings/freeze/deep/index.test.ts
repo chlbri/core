@@ -1,5 +1,7 @@
-import deep from '#core/features/objects/castings/freeze/deep/index';
-import readonlyDeep from '#core/features/objects/castings/readonly/deep/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const deep = _castings.objects.freeze.deep;
+const readonlyDeep = _castings.objects.readonly.deep;
 
 describe('#01 => freeze deep index alias', () => {
   test('#01 => matches the readonly deep function', () =>

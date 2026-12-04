@@ -1,4 +1,6 @@
-import { castings } from '#core/features/common/castings/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.common;
 
 describe('#01 => callable', () => {
   test('#01 => main yields unknown', () =>

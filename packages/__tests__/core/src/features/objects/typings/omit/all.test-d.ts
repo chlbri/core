@@ -1,4 +1,6 @@
-import omit from '#core/features/objects/typings/omit/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const omit = _typings.objects.omit;
 
 describe('#01 => typings omit aggregate', () => {
   describe('#01 => callable', () => {

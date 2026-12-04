@@ -1,4 +1,6 @@
-import contains from '#core/features/strings/typings/contains';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const contains = _typings.strings.contains;
 
 test('#01 => returns true on a match', () =>
   expectTypeOf(contains('abc', 'b')).toEqualTypeOf<true>());

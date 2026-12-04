@@ -1,5 +1,7 @@
-import type { PrimitiveObject } from '#core/features/common/types';
-import fn from '#core/features/common/typings/primitive/object';
+import type { PrimitiveObject } from '@bemedev/core/lib/features/common/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.primitive.object;
 
 type Expected = {
   readonly forceCast: (_?: unknown) => PrimitiveObject;

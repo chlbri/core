@@ -1,4 +1,6 @@
-import is from '#core/features/arrays/typings/tuple/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.arrays.tuple.is;
 
 describe('#01 => typings tuple is', () => {
   test('#01 => readonly tuple is true', () =>

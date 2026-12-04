@@ -1,4 +1,6 @@
-import require from '#core/features/objects/castings/require/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const require = _castings.objects.require;
 
 describe('#01 => require aggregate', () => {
   describe('#01 => callable', () => {

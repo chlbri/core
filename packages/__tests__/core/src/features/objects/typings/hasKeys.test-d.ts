@@ -1,4 +1,6 @@
-import hasKeys from '#core/features/objects/typings/hasKeys';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const hasKeys = _typings.objects.hasKeys;
 
 describe('#01 => typings hasKeys', () => {
   test('#01 => yields true for known keys', () =>

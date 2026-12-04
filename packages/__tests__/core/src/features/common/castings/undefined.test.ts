@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/undefined';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.undefined;
 
 describe('#01 => undefined cast', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

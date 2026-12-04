@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/bigint';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.bigint;
 
 describe('#01 => bigint cast', () => {
   test('#01 => returns the given bigint', () => expect(fn(1n)).toBe(1n));

@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/readonly/not';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.readonly.not;
 
 describe('#01 => readonly not', () => {
   test('#01 => removes readonly at the top level', () =>

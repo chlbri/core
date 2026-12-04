@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/castings/pick/deep/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const deep = _castings.objects.pick.deep;
 
 describe('#01 => pick deep aggregate', () => {
   describe('#01 => callable', () => {

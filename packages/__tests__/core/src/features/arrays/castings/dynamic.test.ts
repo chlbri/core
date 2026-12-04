@@ -1,4 +1,6 @@
-import dynamic from '#core/features/arrays/castings/dynamic';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const dynamic = _castings.arrays.dynamic;
 
 describe('#01 => dynamic', () => {
   const array = [1, 2, 3];

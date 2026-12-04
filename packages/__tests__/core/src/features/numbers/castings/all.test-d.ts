@@ -1,5 +1,7 @@
-import { castings } from '#core/features/numbers/castings/all';
-import type { Digit } from '#core/features/numbers/types';
+import type { Digit } from '@bemedev/core/lib/features/numbers/types';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.numbers;
 
 test('#01 => main call returns a number', () =>
   expectTypeOf(castings(1)).toEqualTypeOf<number>());

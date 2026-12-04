@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/defaulted/typings';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.defaulted.typings;
 
 describe('#01 => defaulted typings', () => {
   test('#01 => undefined base yields the fallback', () =>

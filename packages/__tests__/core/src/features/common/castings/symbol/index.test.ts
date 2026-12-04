@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/symbol/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.symbol;
 
 describe('#01 => symbol cast', () => {
   const value = Symbol('a');

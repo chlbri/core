@@ -1,4 +1,6 @@
-import deep from '#core/features/arrays/typings/reduce/deep';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const deep = _typings.arrays.reduce.deep;
 
 describe('#01 => typings reduce deep', () => {
   test('#01 => unwraps three nested arrays', () =>

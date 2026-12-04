@@ -1,4 +1,6 @@
-import not from '#core/features/objects/typings/freeze/deep/not';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const not = _typings.objects.freeze.deep.not;
 
 describe('#01 => typings freeze deep not', () => {
   test('#01 => removes readonly recursively', () =>

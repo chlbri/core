@@ -1,4 +1,6 @@
-import by from '#core/features/objects/castings/omit/by/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const by = _castings.objects.omit.by;
 
 describe('#01 => omit by aggregate', () => {
   describe('#01 => callable', () => {

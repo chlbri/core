@@ -1,6 +1,8 @@
-import fn from '#core/features/common/castings/required/all';
-import deep from '#core/features/common/castings/required/deep';
-import index from '#core/features/common/castings/required/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.required;
+const deep = _castings.common.required.deep;
+const index = _castings.common.required;
 
 describe('#01 => required all', () => {
   test('#01 => is the index helper', () => expect(fn).toBe(index));

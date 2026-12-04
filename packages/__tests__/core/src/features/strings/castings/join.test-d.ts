@@ -1,4 +1,6 @@
-import join from '#core/features/strings/castings/join';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const join = _castings.strings.join;
 
 test('#01 => joins with a separator', () =>
   expectTypeOf(join('-', 'a', 'b', 'c')).toEqualTypeOf<'a-b-c'>());

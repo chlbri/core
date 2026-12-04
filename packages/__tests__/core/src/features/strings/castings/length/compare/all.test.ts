@@ -1,11 +1,13 @@
-import compareAll from '#core/features/strings/castings/length/compare/all';
-import compareIndex from '#core/features/strings/castings/length/compare/index';
-import compareLow from '#core/features/strings/castings/length/compare/low';
-import numberAll from '#core/features/strings/castings/length/compare/number/all';
-import numberIndex from '#core/features/strings/castings/length/compare/number/index';
-import numberLow from '#core/features/strings/castings/length/compare/number/low';
-import numberTyped from '#core/features/strings/castings/length/compare/number/typed';
-import compareTyped from '#core/features/strings/castings/length/compare/typed';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const compareAll = _castings.strings.length.compare;
+const compareIndex = _castings.strings.length.compare;
+const compareLow = _castings.strings.length.compare.low;
+const numberAll = _castings.strings.length.compare.number;
+const numberIndex = _castings.strings.length.compare.number;
+const numberLow = _castings.strings.length.compare.number.low;
+const numberTyped = _castings.strings.length.compare.number;
+const compareTyped = _castings.strings.length.compare;
 
 describe('#01 => compare main', () => {
   test('#00 => is a function', () => expect(typeof compareAll).toBe('function'));

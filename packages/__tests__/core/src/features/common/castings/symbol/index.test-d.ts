@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/symbol/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.symbol;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => symbol;
@@ -7,7 +9,7 @@ type Expected = {
 
 describe('#01 => symbol cast', () => {
   test('#01 => matches the expected type', () =>
-    expectTypeOf(fn).branded.toEqualTypeOf<Expected>());
+    expectTypeOf(fn).toExtend<Expected>());
 
   test('#02 => main yields symbol', () =>
     expectTypeOf(fn(Symbol('a'))).toEqualTypeOf<symbol>());

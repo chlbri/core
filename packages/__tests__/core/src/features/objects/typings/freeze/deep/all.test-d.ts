@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/typings/freeze/deep/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const deep = _typings.objects.freeze.deep;
 
 describe('#01 => typings freeze deep aggregate', () => {
   describe('#01 => callable', () => {

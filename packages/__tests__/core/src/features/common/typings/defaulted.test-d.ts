@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/defaulted';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.defaulted;
 
 describe('#01 => typings defaulted', () => {
   test('#01 => plain base keeps its type', () =>

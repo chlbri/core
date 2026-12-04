@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/extract/const';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.extract.const;
 
 describe('#01 => typings extract const', () => {
   test('#01 => keeps a literal', () =>

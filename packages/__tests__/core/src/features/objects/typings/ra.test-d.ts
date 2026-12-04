@@ -1,5 +1,7 @@
-import ra from '#core/features/objects/typings/ra';
-import type { Ra } from '#types';
+import type { Ra } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const ra = _typings.objects.ra;
 
 describe('#01 => typings ra', () => {
   test('#01 => yields a permissive record', () =>

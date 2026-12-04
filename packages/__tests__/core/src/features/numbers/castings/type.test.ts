@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/type';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.type;
 
 describe('#01 => type', () => {
   test('#01 => references the Number constructor', () => expect(fn).toBe(Number));

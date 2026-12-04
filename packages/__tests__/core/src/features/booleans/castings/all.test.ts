@@ -1,4 +1,6 @@
-import { castings } from '#core/features/booleans/castings/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.booleans;
 
 describe('#01 => castings', () => {
   describe('#01 => identity cast', () => {

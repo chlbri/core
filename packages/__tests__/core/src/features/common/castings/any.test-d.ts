@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/any';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.any;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => any;

@@ -1,4 +1,6 @@
-import _length from '#core/features/arrays/castings/length/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const _length = _castings.arrays._length;
 
 describe('#01 => _length', () => {
   describe('#01 => callable', () => {

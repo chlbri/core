@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/is/notDefined';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.is.notDefined;
 
 describe('#01 => is not defined', () => {
   test('#01 => is a non-nullish guard', () =>

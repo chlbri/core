@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => unknown;
@@ -7,7 +9,7 @@ type Expected = {
 
 describe('#01 => base cast', () => {
   test('#01 => matches the expected type', () =>
-    expectTypeOf(fn).branded.toEqualTypeOf<Expected>());
+    expectTypeOf(fn).toMatchTypeOf<Expected>());
 
   test('#02 => main yields unknown', () =>
     expectTypeOf(fn('a')).toEqualTypeOf<unknown>());

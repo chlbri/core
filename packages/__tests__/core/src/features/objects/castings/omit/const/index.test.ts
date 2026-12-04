@@ -1,4 +1,6 @@
-import omit from '#core/features/objects/castings/omit/const/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const omit = _castings.objects.omit.const;
 
 describe('#01 => omit const', () => {
   test('#01 => removes the listed keys', () =>

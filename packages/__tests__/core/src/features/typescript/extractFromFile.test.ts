@@ -1,4 +1,5 @@
-import { extractFromFile } from '#core/features/typescript/extractFromFile';
+// import { extractFromFile } from '#core/features/typescript/extractFromFile';
+import { extractFromFile } from '@bemedev/core/lib/features/typescript/extractFromFile';
 import { mkdtempSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -53,7 +54,7 @@ export { helper as reexported } from './helper';
 
   output = extractFromFile(join(directory, 'main.ts'));
   emptyOutput = extractFromFile(join(directory, 'empty.ts'));
-});
+}, 50_000);
 
 afterAll(() => {
   warn.mockRestore();

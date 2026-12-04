@@ -1,4 +1,6 @@
-import startsWith from '#core/features/strings/typings/startsWith';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const startsWith = _typings.strings.startsWith;
 
 test('#01 => returns true on a match', () =>
   expectTypeOf(startsWith('abc', 'ab')).toEqualTypeOf<true>());

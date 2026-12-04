@@ -1,4 +1,6 @@
-import dynamic from '#core/features/objects/typings/freeze/dynamic';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const dynamic = _typings.objects.freeze.dynamic;
 
 describe('#01 => typings freeze dynamic', () => {
   test('#01 => keeps the inferred type', () =>

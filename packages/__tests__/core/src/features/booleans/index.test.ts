@@ -1,6 +1,6 @@
-import { castings as castingsAll } from '#core/features/booleans/castings/all';
-import { castings, typings } from '#core/features/booleans/index';
-import { typings as typingsAll } from '#core/features/booleans/typings/all';
+import { castings as castingsAll } from '@bemedev/core/lib/features/booleans/castings/all';
+import { castings, typings } from '@bemedev/core/lib/features/booleans/index';
+import { typings as typingsAll } from '@bemedev/core/lib/features/booleans/typings/all';
 
 describe('#01 => index', () => {
   test('#01 => re-exports castings', () => expect(castings).toBe(castingsAll));

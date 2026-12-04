@@ -1,5 +1,7 @@
-import dynamic from '#core/features/objects/castings/freeze/dynamic';
-import readonlyDynamic from '#core/features/objects/castings/readonly/dynamic';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const dynamic = _castings.objects.freeze.dynamic;
+const readonlyDynamic = _castings.objects.readonly.dynamic;
 
 describe('#01 => freeze dynamic alias', () => {
   test('#01 => matches the readonly dynamic', () =>

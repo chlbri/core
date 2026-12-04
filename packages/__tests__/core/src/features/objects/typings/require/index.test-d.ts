@@ -1,4 +1,6 @@
-import require from '#core/features/objects/typings/require/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const require = _typings.objects.require;
 
 describe('#01 => typings require', () => {
   test('#01 => intersects two objects', () =>

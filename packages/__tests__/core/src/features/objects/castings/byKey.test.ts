@@ -1,4 +1,6 @@
-import byKey from '#core/features/objects/castings/byKey';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const byKey = _castings.objects.byKey;
 
 describe('#01 => byKey', () => {
   const object = { a: 1, b: 'x', c: { d: 2 } };

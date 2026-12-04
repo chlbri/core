@@ -1,4 +1,6 @@
-import by from '#core/features/objects/typings/pick/by';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const by = _typings.objects.pick.by;
 
 describe('#01 => typings pick by', () => {
   test('#01 => keeps a value-typed property', () =>

@@ -1,5 +1,7 @@
-import not from '#core/features/objects/castings/freeze/deep/not';
-import readonlyDeepNot from '#core/features/objects/castings/readonly/deep/not';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const not = _castings.objects.freeze.deep.not;
+const readonlyDeepNot = _castings.objects.readonly.deep.not;
 
 describe('#01 => freeze deep not alias', () => {
   test('#01 => matches the readonly deep not', () =>

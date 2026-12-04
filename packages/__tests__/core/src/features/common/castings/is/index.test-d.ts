@@ -1,5 +1,7 @@
-import defined from '#core/features/common/castings/is/defined';
-import fn from '#core/features/common/castings/is/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const defined = _castings.common.is.defined;
+const fn = _castings.common.is.defined;
 
 describe('#01 => is index', () => {
   test('#01 => matches the defined guard', () =>

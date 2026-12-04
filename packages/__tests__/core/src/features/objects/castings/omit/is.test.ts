@@ -1,4 +1,6 @@
-import is from '#core/features/objects/castings/omit/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.objects.omit.is;
 
 describe('#01 => omit is', () => {
   test('#01 => returns true without keys', () => expect(is({ a: 1 })).toBe(true));

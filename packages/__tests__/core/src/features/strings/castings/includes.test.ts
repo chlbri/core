@@ -1,4 +1,6 @@
-import includes from '#core/features/strings/castings/includes';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const includes = _castings.strings.includes;
 
 describe('#01 => includes', () => {
   test('#01 => finds a single segment', () => {

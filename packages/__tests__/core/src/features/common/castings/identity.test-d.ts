@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/identity';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.identity;
 
 describe('#01 => identity cast', () => {
   test('#01 => matches the generic signature', () =>

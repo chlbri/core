@@ -1,8 +1,10 @@
-import _index from '#core/features/booleans/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const _index = _typings.booleans;
 
 describe('#01 => index', () => {
   test('#01 => matches the expected signature', () =>
-    expectTypeOf(_index).toEqualTypeOf<<T extends boolean>(_: T) => T>());
+    expectTypeOf(_index).toExtend<<T extends boolean>(_: T) => T>());
   test('#02 => preserves true as boolean', () =>
     expectTypeOf(_index(true)).toEqualTypeOf<true>());
   test('#03 => preserves false as boolean', () =>

@@ -1,5 +1,7 @@
-import fn from '#core/features/common/castings/primitive/object/is';
-import type { PrimitiveObject } from '#core/features/common/types';
+import type { PrimitiveObject } from '@bemedev/core/lib/features/common/types';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.primitive.object.is;
 
 describe('#01 => is primitive object', () => {
   test('#01 => is a PrimitiveObject guard', () =>

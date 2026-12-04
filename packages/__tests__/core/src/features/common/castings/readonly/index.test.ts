@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/readonly/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.readonly;
 
 describe('#01 => readonly cast', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

@@ -1,4 +1,6 @@
-import reduce from '#core/features/arrays/typings/reduce/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const reduce = _typings.arrays.reduce;
 
 describe('#01 => typings reduce', () => {
   test('#01 => extracts a number from an array', () =>

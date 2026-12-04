@@ -1,5 +1,7 @@
-import permutations from '#core/features/arrays/castings/tuple/permutations/index';
-import strict from '#core/features/arrays/castings/tuple/permutations/strict';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const permutations = _castings.arrays.tuple.permutations;
+const strict = _castings.arrays.tuple.permutations.strict;
 
 describe('#01 => strict permutations', () => {
   test('#01 => returns the two permutations of two values', () =>

@@ -1,4 +1,6 @@
-import pick from '#core/features/objects/typings/pick/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const pick = _typings.objects.pick;
 
 describe('#01 => typings pick aggregate', () => {
   describe('#01 => callable', () => {

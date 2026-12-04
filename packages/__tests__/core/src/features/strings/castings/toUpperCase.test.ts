@@ -1,4 +1,6 @@
-import toUpperCase from '#core/features/strings/castings/toUpperCase';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const toUpperCase = _castings.strings.toUpperCase;
 
 describe('#01 => toUpperCase', () => {
   test('#01 => uppercases a word', () => {

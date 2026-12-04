@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/primitive/object/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.primitive.object.is;
 
 describe('#01 => is primitive object', () => {
   test('#01 => accepts a primitive', () => expect(fn(1)).toBe(true));

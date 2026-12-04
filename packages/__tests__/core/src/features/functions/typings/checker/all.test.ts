@@ -1,4 +1,6 @@
-import checker from '#core/features/functions/typings/checker/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const checker = _typings.functions.checker;
 
 describe('#00 => typings checker all', () => {
   const check = (v: unknown): v is number => typeof v === 'number';

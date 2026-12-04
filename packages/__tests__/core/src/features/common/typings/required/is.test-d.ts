@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/required/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.required.is;
 
 describe('#01 => typings required is', () => {
   test('#01 => true for a string', () =>

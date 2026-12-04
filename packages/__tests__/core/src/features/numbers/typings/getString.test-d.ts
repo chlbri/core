@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/typings/getString';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.numbers.getString;
 
 test('#01 => converts an integer literal', () =>
   expectTypeOf(fn(42)).toEqualTypeOf<'42'>());

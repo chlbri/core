@@ -1,4 +1,6 @@
-import omit from '#core/features/objects/castings/omit/deep/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const omit = _castings.objects.omit.deep;
 
 describe('#01 => omit deep', () => {
   test('#01 => removes the key at the root', () =>

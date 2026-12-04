@@ -1,4 +1,6 @@
-import reduce from '#core/features/arrays/castings/reduce';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const reduce = _castings.arrays.reduce;
 
 describe('#01 => reduce', () => {
   test('#01 => unwraps a one-element array', () => expect(reduce([42])).toBe(42));

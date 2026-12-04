@@ -1,4 +1,6 @@
-import pick from '#core/features/objects/castings/pick/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const pick = _castings.objects.pick;
 
 describe('#01 => pick aggregate', () => {
   describe('#01 => callable', () => {

@@ -1,5 +1,14 @@
-import { typings } from '#core/features/objects/typings/all';
-import type { KeyTypes, PrimitiveObjectMap, Ra, Rn, Ru, To } from '#types';
+import type {
+  KeyTypes,
+  PrimitiveObjectMap,
+  Ra,
+  Rn,
+  Ru,
+  To,
+} from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.objects;
 
 describe('#01 => typings aggregate', () => {
   test('#01 => yields an object', () =>

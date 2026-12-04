@@ -1,4 +1,6 @@
-import forceCast from '#core/features/functions/typings/forceCast';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const forceCast = _typings.functions.forceCast;
 
 describe('#00 => typings forceCast', () => {
   test('#01 => is a function', () => expect(typeof forceCast).toBe('function'));

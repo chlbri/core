@@ -1,4 +1,6 @@
-import is from '#core/features/objects/castings/omit/deep/by/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.objects.omit.deep.by.is;
 
 describe('#01 => omit deep by is', () => {
   test('#01 => returns true without values', () => expect(is({ a: 1 })).toBe(true));

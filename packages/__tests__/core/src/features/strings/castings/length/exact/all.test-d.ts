@@ -1,4 +1,6 @@
-import exactAll from '#core/features/strings/castings/length/exact/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const exactAll = _castings.strings.length.exact;
 
 test('#01 => is returns a boolean', () =>
   expectTypeOf(exactAll.is(2, 'ab')).toEqualTypeOf<boolean>());

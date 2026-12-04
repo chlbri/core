@@ -1,4 +1,6 @@
-import { typings } from '#core/features/objects/typings/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.objects;
 
 describe('#01 => typings aggregate runtime', () => {
   describe('#01 => callable', () => {

@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/defaulted/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.defaulted;
 
 describe('#01 => defaulted all', () => {
   test('#01 => main yields NonN of a plain value', () =>

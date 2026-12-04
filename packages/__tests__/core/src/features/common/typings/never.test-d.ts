@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/never';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.never;
 
 type Expected = {
   readonly forceCast: (_?: unknown) => never;

@@ -1,4 +1,6 @@
-import concatAll from '#core/features/strings/castings/concat/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const concatAll = _castings.strings.concat;
 
 test('#01 => main concatenates with spaces', () =>
   expectTypeOf(concatAll('a', 'b', 'c')).toEqualTypeOf<'a b c'>());

@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/clone';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.clone;
 
 describe('#01 => clone cast', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/getString';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.getString;
 
 describe('#01 => getString', () => {
   test('#01 => converts an integer', () => expect(fn(42)).toBe('42'));

@@ -1,5 +1,7 @@
-import type { Keys, Primitive } from '#core/features/common/types';
-import { typings } from '#core/features/common/typings/all';
+import type { Keys, Primitive } from '@bemedev/core/lib/features/common/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.common;
 
 describe('#01 => callable', () => {
   test('#01 => main yields unknown', () =>

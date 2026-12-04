@@ -1,5 +1,7 @@
-import not from '#core/features/objects/castings/freeze/not';
-import readonlyNot from '#core/features/objects/castings/readonly/not';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const not = _castings.objects.freeze.not;
+const readonlyNot = _castings.objects.readonly.not;
 
 describe('#01 => freeze not alias', () => {
   test('#01 => matches the readonly not', () => expect(not).toBe(readonlyNot));

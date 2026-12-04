@@ -1,8 +1,10 @@
-import sepAll from '#core/features/strings/castings/concat/withSeparator/all';
-import sepBuild from '#core/features/strings/castings/concat/withSeparator/build';
-import sepIndex from '#core/features/strings/castings/concat/withSeparator/index';
-import sepLow from '#core/features/strings/castings/concat/withSeparator/low';
-import sepTyped from '#core/features/strings/castings/concat/withSeparator/typed';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const sepAll = _castings.strings.concat.withSeparator;
+const sepBuild = _castings.strings.concat.withSeparator.build;
+const sepIndex = _castings.strings.concat.withSeparator;
+const sepLow = _castings.strings.concat.withSeparator.low;
+const sepTyped = _castings.strings.concat.withSeparator;
 
 describe('#01 => withSeparator main', () => {
   test('#00 => is a function', () => expect(typeof sepAll).toBe('function'));

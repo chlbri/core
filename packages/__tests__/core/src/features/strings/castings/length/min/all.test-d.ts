@@ -1,4 +1,6 @@
-import minAll from '#core/features/strings/castings/length/min/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const minAll = _castings.strings.length.min;
 
 test('#01 => is returns a boolean', () =>
   expectTypeOf(minAll.is(1, 'ab')).toEqualTypeOf<boolean>());

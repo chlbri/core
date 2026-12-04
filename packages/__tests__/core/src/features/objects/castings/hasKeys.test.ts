@@ -1,4 +1,6 @@
-import hasKeys from '#core/features/objects/castings/hasKeys';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const hasKeys = _castings.objects.hasKeys;
 
 describe('#01 => hasKeys', () => {
   test('#01 => accepts every present key', () =>

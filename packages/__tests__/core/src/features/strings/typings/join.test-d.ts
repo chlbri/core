@@ -1,4 +1,6 @@
-import join from '#core/features/strings/typings/join';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const join = _typings.strings.join;
 
 test('#01 => joins with a separator', () =>
   expectTypeOf(join('-', 'a', 'b')).toEqualTypeOf<'a-b'>());

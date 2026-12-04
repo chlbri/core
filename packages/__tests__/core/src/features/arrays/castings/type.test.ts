@@ -1,4 +1,6 @@
-import arrayType from '#core/features/arrays/castings/type';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const arrayType = _castings.arrays.type;
 
 describe('#01 => type', () => {
   test('#01 => equals the Array constructor', () => expect(arrayType).toBe(Array));

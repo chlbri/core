@@ -1,5 +1,7 @@
-import keyTypes from '#core/features/objects/typings/keyTypes';
-import type { KeyTypes } from '#types';
+import type { KeyTypes } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const keyTypes = _typings.objects.keyTypes;
 
 describe('#01 => typings keyTypes', () => {
   const howto = keyTypes();

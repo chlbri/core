@@ -1,4 +1,6 @@
-import length from '#core/features/arrays/castings/length/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const length = _castings.arrays._length;
 
 describe('#01 => length', () => {
   test('#01 => counts three values', () => expect(length(1, 2, 3)).toBe(3));

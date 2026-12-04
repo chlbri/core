@@ -1,4 +1,6 @@
-import indexes from '#core/features/arrays/castings/indexes';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const indexes = _castings.arrays.indexes;
 
 describe('#01 => indexes', () => {
   test('#01 => returns the index of a single value', () =>

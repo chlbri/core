@@ -1,4 +1,6 @@
-import booleanType from '#core/features/booleans/typings/type';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const booleanType = _typings.booleans.type;
 
 describe('#01 => type', () => {
   test('#01 => is boolean', () =>

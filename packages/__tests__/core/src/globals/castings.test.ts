@@ -459,17 +459,3 @@ describe('#04 => objects', () => {
     expect(objects.noExtra()({ a: 1 })).toEqual({ a: 1 });
   });
 });
-
-describe('#05 => strings', () => {
-  test('#00 => cannot be instantiated', async () => {
-    await expect(import('#core/features/strings/castings/all')).rejects.toThrow(
-      TypeError,
-    );
-  });
-
-  test('#01 => makes the globals barrel fail', async () => {
-    await expect(import('#core/globals/castings')).rejects.toThrow(
-      /read only property 'length'/,
-    );
-  });
-});

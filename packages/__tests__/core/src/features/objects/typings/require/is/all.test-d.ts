@@ -1,4 +1,6 @@
-import is from '#core/features/objects/typings/require/is/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.objects.require.is;
 
 describe('#01 => typings require is aggregate', () => {
   describe('#01 => callable', () => {

@@ -1,4 +1,6 @@
-import is from '#core/features/functions/castings/is/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.functions.is;
 
 describe('#00 => is', () => {
   test('#01 => arrow is a function', () => expect(is(() => 1)).toBe(true));

@@ -1,4 +1,6 @@
-import is from '#core/features/functions/castings/is/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.functions.is;
 
 describe('#00 => is', () => {
   const guard = is.strict(() => true);

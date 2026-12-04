@@ -1,4 +1,6 @@
-import permutations from '#core/features/arrays/castings/tuple/permutations/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const permutations = _castings.arrays.tuple.permutations;
 
 describe('#01 => permutations', () => {
   test('#01 => returns the two permutations of two values', () =>

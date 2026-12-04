@@ -1,4 +1,6 @@
-import collect from '#core/features/arrays/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const collect = _castings.arrays;
 
 describe('#01 => collect', () => {
   test('#01 => collects the given values', () =>

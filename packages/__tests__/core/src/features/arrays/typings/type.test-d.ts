@@ -1,4 +1,6 @@
-import type_ from '#core/features/arrays/typings/type';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const type_ = _typings.arrays.type;
 
 describe('#01 => typings type', () => {
   test('#01 => is the unknown array type', () =>

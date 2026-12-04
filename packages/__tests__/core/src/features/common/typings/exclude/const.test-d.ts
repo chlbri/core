@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/exclude/const';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.exclude.const;
 
 describe('#01 => typings exclude const', () => {
   test('#01 => removes a literal', () =>

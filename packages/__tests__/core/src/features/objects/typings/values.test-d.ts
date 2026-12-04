@@ -1,4 +1,6 @@
-import values from '#core/features/objects/typings/values';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const values = _typings.objects.values;
 
 describe('#01 => typings values', () => {
   test('#01 => yields a value array', () =>

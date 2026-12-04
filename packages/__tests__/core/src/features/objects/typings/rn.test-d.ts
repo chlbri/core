@@ -1,5 +1,7 @@
-import rn from '#core/features/objects/typings/rn';
-import type { Rn } from '#types';
+import type { Rn } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const rn = _typings.objects.rn;
 
 describe('#01 => typings rn', () => {
   test('#01 => yields a never record', () =>

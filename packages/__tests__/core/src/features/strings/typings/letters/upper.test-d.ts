@@ -1,5 +1,7 @@
-import type { UpperLetters } from '#core/features/strings/types';
-import upper from '#core/features/strings/typings/letters/upper';
+import type { UpperLetters } from '@bemedev/core/lib/features/strings/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const upper = _typings.strings.letters.upper;
 
 test('#01 => main returns UpperLetters', () =>
   expectTypeOf(upper('A')).toEqualTypeOf<UpperLetters>());

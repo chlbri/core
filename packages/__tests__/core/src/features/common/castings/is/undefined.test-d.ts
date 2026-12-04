@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/is/undefined';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.is.undefined;
 
 describe('#01 => is undefined', () => {
   test('#01 => is an undefined guard', () =>

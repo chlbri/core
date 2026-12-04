@@ -1,4 +1,6 @@
-import tuple from '#core/features/arrays/typings/tuple/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const tuple = _typings.arrays.tuple;
 
 describe('#01 => typings tuple aggregate', () => {
   describe('#01 => callable', () => {

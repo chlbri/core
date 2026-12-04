@@ -1,4 +1,6 @@
-import ra from '#core/features/objects/castings/ra';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const ra = _castings.objects.ra;
 
 describe('#01 => ra', () => {
   test('#01 => returns the same reference', () => {

@@ -1,4 +1,6 @@
-import byType from '#core/features/functions/typings/checker/byType/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const byType = _typings.functions.checker.byType;
 
 describe('#00 => typings byType', () => {
   const check = (v: unknown): v is number => typeof v === 'number';

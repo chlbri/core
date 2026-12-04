@@ -1,4 +1,6 @@
-import strict from '#core/features/objects/typings/require/strict';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const strict = _typings.objects.require.strict;
 
 describe('#01 => typings require strict', () => {
   test('#01 => requires the given keys', () =>

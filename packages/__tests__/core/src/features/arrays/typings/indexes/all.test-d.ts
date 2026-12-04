@@ -1,4 +1,6 @@
-import indexes from '#core/features/arrays/typings/indexes/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const indexes = _typings.arrays.indexes;
 
 describe('#01 => typings indexes aggregate', () => {
   describe('#01 => callable', () => {

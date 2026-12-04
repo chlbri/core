@@ -1,4 +1,6 @@
-import forceCast from '#core/features/objects/typings/freeze/forceCast';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const forceCast = _typings.objects.freeze.forceCast;
 
 describe('#01 => typings freeze forceCast', () => {
   test('#01 => yields a readonly object', () =>

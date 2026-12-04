@@ -1,5 +1,7 @@
-import ru from '#core/features/objects/typings/ru';
-import type { Ru } from '#types';
+import type { Ru } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const ru = _typings.objects.ru;
 
 describe('#01 => typings ru', () => {
   test('#01 => yields an open record', () =>

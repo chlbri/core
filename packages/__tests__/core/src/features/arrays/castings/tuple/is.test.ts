@@ -1,4 +1,4 @@
-import is from '#core/features/arrays/castings/tuple/is';
+import is from '@bemedev/core/lib/features/arrays/castings/tuple/is';
 
 describe('#01 => tuple is', () => {
   const numbers = is<number>(

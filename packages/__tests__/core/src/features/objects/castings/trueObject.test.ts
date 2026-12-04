@@ -1,4 +1,6 @@
-import trueObject from '#core/features/objects/castings/trueObject';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const trueObject = _castings.objects.trueObject;
 
 describe('#01 => trueObject', () => {
   describe('#01 => callable', () => {

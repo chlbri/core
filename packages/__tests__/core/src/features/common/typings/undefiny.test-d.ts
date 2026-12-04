@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/undefiny';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.undefiny;
 
 describe('#01 => typings undefiny', () => {
   test('#01 => widens a number with undefined', () =>

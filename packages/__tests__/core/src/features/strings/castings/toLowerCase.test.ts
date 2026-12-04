@@ -1,4 +1,6 @@
-import toLowerCase from '#core/features/strings/castings/toLowerCase';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const toLowerCase = _castings.strings.toLowerCase;
 
 describe('#01 => toLowerCase', () => {
   test('#01 => lowercases a word', () => {

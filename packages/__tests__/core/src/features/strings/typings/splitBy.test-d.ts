@@ -1,4 +1,6 @@
-import splitBy from '#core/features/strings/typings/splitBy';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const splitBy = _typings.strings.splitBy;
 
 test('#01 => splits on the default dot', () =>
   expectTypeOf(splitBy('a.b.c')).toEqualTypeOf<['a', 'b', 'c']>());

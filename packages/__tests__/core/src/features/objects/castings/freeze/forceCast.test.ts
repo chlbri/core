@@ -1,5 +1,7 @@
-import forceCast from '#core/features/objects/castings/freeze/forceCast';
-import readonlyForceCast from '#core/features/objects/castings/readonly/forceCast';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const forceCast = _castings.objects.freeze.forceCast;
+const readonlyForceCast = _castings.objects.readonly.forceCast;
 
 describe('#01 => freeze forceCast alias', () => {
   test('#01 => matches the readonly forceCast', () =>

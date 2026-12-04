@@ -1,4 +1,6 @@
-import not from '#core/features/objects/typings/freeze/not';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const not = _typings.objects.freeze.not;
 
 describe('#01 => typings freeze not', () => {
   test('#01 => removes readonly', () =>

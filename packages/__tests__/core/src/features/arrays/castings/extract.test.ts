@@ -1,4 +1,6 @@
-import extract from '#core/features/arrays/castings/extract';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const extract = _castings.arrays.extract;
 
 describe('#01 => extract', () => {
   const array = [1, 2, 3, 4];

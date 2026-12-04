@@ -1,4 +1,6 @@
-import is from '#core/features/objects/typings/readonly/deep/not/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.objects.readonly.deep.not.is;
 
 describe('#01 => typings readonly deep not is', () => {
   test('#01 => yields true for a mutable object', () =>

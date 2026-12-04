@@ -1,4 +1,6 @@
-import not from '#core/features/objects/typings/readonly/deep/not/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const not = _typings.objects.readonly.deep.not;
 
 describe('#01 => typings readonly deep not', () => {
   test('#01 => removes readonly recursively', () =>

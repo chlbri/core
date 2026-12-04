@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/exclude/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.exclude;
 
 describe('#01 => typings exclude', () => {
   test('#01 => removes a matched type', () =>

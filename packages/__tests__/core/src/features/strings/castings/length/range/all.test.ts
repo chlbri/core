@@ -1,14 +1,16 @@
-import rangeAll from '#core/features/strings/castings/length/range/all';
-import exclusiveAll from '#core/features/strings/castings/length/range/exclusive/all';
-import exclusiveIndex from '#core/features/strings/castings/length/range/exclusive/index';
-import exclusiveIs from '#core/features/strings/castings/length/range/exclusive/is';
-import exclusiveLow from '#core/features/strings/castings/length/range/exclusive/low';
-import exclusiveStrict from '#core/features/strings/castings/length/range/exclusive/strict';
-import inclusiveAll from '#core/features/strings/castings/length/range/inclusive/all';
-import inclusiveIndex from '#core/features/strings/castings/length/range/inclusive/index';
-import inclusiveIs from '#core/features/strings/castings/length/range/inclusive/is';
-import inclusiveLow from '#core/features/strings/castings/length/range/inclusive/low';
-import inclusiveStrict from '#core/features/strings/castings/length/range/inclusive/strict';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const rangeAll = _castings.strings.length.range;
+const exclusiveAll = _castings.strings.length.range.exclusive;
+const exclusiveIndex = _castings.strings.length.range.exclusive;
+const exclusiveIs = _castings.strings.length.range.exclusive.is;
+const exclusiveLow = _castings.strings.length.range.exclusive.low;
+const exclusiveStrict = _castings.strings.length.range.exclusive;
+const inclusiveAll = _castings.strings.length.range.inclusive;
+const inclusiveIndex = _castings.strings.length.range.inclusive;
+const inclusiveIs = _castings.strings.length.range.inclusive.is;
+const inclusiveLow = _castings.strings.length.range.inclusive.low;
+const inclusiveStrict = _castings.strings.length.range.inclusive;
 
 describe('#01 => range object', () => {
   test('#01 => is an object', () => expect(typeof rangeAll).toBe('object'));

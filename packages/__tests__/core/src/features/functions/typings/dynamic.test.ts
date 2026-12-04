@@ -1,4 +1,6 @@
-import dynamic from '#core/features/functions/typings/dynamic';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const dynamic = _typings.functions.dynamic;
 
 describe('#00 => typings dynamic', () => {
   test('#01 => is a function', () => expect(typeof dynamic).toBe('function'));

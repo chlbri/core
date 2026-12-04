@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/partial/deep';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.partial.deep;
 
 describe('#01 => typings partial deep', () => {
   test('#01 => makes nested properties optional', () =>

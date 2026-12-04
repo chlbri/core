@@ -1,4 +1,6 @@
-import tuple from '#core/features/arrays/castings/tuple/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const tuple = _castings.arrays.tuple;
 
 describe('#01 => tuple aggregate', () => {
   describe('#01 => callable', () => {

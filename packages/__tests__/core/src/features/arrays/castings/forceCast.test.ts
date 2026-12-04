@@ -1,4 +1,6 @@
-import forceCast from '#core/features/arrays/castings/forceCast';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const forceCast = _castings.arrays.forceCast;
 
 describe('#01 => forceCast', () => {
   const value = [1, 2, 3];

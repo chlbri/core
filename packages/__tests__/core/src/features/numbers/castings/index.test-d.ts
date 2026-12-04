@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers;
 
 test('#01 => main call returns a number', () =>
   expectTypeOf(fn(1)).toEqualTypeOf<number>());

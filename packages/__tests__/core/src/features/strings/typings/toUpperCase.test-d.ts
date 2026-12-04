@@ -1,4 +1,6 @@
-import toUpperCase from '#core/features/strings/typings/toUpperCase';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const toUpperCase = _typings.strings.toUpperCase;
 
 test('#01 => uppercases a literal', () =>
   expectTypeOf(toUpperCase('abc')).toEqualTypeOf<'ABC'>());

@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/symbol/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.symbol.is;
 
 describe('#01 => symbol is guard', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

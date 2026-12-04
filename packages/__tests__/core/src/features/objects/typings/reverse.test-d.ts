@@ -1,4 +1,6 @@
-import reverse from '#core/features/objects/typings/reverse';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const reverse = _typings.objects.reverse;
 
 describe('#01 => typings reverse', () => {
   test('#01 => swaps keys and values', () =>

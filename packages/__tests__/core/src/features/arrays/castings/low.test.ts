@@ -1,4 +1,6 @@
-import low from '#core/features/arrays/castings/low';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const low = _castings.arrays.low;
 
 describe('#01 => low', () => {
   test('#01 => collects the values', () => expect(low(1, 2, 3)).toEqual([1, 2, 3]));

@@ -1,4 +1,6 @@
-import multiply from '#core/features/arrays/typings/tuple/multiply';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const multiply = _typings.arrays.tuple.number;
 
 describe('#01 => typings tuple multiply', () => {
   test('#01 => repeats a literal', () =>

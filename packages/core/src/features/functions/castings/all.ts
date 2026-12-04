@@ -16,6 +16,6 @@ import is from './is/all';
  *
  * @see -- type {@linkcode FnBasic}
  */
-const castings = expandFn(_index, { is, forceCast, dynamic, checker });
+export const castings = expandFn(_index, { is, forceCast, dynamic, checker });
 
 export default castings;

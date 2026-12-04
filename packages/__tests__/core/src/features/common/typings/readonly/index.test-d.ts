@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/readonly/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.readonly;
 
 describe('#01 => typings readonly', () => {
   test('#01 => adds readonly at the top level', () =>

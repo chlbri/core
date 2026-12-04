@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/readonly/not';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.readonly.not;
 
 describe('#01 => readonly not', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

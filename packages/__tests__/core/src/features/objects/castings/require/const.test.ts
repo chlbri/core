@@ -1,4 +1,6 @@
-import require from '#core/features/objects/castings/require/const';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const require = _castings.objects.require.const;
 
 describe('#01 => require const', () => {
   const object: { a?: number } = {};

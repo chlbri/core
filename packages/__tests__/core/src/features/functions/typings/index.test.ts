@@ -1,4 +1,6 @@
-import typings from '#core/features/functions/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.functions;
 
 describe('#00 => typings', () => {
   const fn = () => 1;

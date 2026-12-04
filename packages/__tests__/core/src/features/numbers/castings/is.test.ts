@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.is;
 
 describe('#01 => is', () => {
   test('#01 => detects an integer', () => expect(fn(42)).toBe(true));

@@ -1,5 +1,7 @@
-import freeze from '#core/features/objects/castings/freeze/index';
-import readonly from '#core/features/objects/castings/readonly/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const freeze = _castings.objects.freeze;
+const readonly = _castings.objects.readonly;
 
 describe('#01 => freeze index alias', () => {
   test('#01 => matches the readonly function', () => expect(freeze).toBe(readonly));

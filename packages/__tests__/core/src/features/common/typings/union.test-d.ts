@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/union';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.union;
 
 describe('#01 => typings union', () => {
   test('#01 => unions string literals', () =>

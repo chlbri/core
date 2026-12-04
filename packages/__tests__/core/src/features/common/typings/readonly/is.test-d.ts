@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/readonly/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.readonly.is;
 
 describe('#01 => typings readonly is', () => {
   test('#01 => true for a mutable object', () =>

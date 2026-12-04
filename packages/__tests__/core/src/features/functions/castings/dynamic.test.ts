@@ -1,4 +1,6 @@
-import dynamic from '#core/features/functions/castings/dynamic';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const dynamic = _castings.functions.dynamic;
 
 describe('#00 => dynamic', () => {
   const fn = () => 42;

@@ -1,4 +1,6 @@
-import noExtra from '#core/features/objects/castings/noExtra';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const noExtra = _castings.objects.noExtra;
 
 describe('#01 => noExtra', () => {
   const object = { a: 1, b: 2 };

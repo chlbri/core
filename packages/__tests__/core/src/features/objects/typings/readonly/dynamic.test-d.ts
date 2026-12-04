@@ -1,4 +1,6 @@
-import dynamic from '#core/features/objects/typings/readonly/dynamic';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const dynamic = _typings.objects.readonly.dynamic;
 
 describe('#01 => typings readonly dynamic', () => {
   test('#01 => keeps the inferred type', () =>

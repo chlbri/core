@@ -1,5 +1,7 @@
-import type { Fn } from '#core/features/functions/types';
-import typings from '#core/features/functions/typings/index';
+import type { Fn } from '@bemedev/core/lib/features/functions/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.functions;
 
 test('#01 => call returns Fn', () => expectTypeOf(typings()).toEqualTypeOf<Fn>());
 

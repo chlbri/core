@@ -1,5 +1,7 @@
-import type { Fn } from '#core/features/functions/types';
-import forceCast from '#core/features/functions/typings/forceCast';
+import type { Fn } from '@bemedev/core/lib/features/functions/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const forceCast = _typings.functions.forceCast;
 
 test('#01 => returns Fn', () =>
   expectTypeOf(forceCast<[number], string>()).toEqualTypeOf<Fn<[number], string>>());

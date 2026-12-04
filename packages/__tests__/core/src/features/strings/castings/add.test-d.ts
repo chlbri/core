@@ -1,4 +1,6 @@
-import add from '#core/features/strings/castings/add';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const add = _castings.strings.add;
 
 test('#01 => wraps between prefix and suffix', () =>
   expectTypeOf(add('abc', '[', ']')).toEqualTypeOf<'[abc]'>());

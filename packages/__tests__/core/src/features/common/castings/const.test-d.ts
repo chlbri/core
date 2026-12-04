@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/const';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.const;
 
 describe('#01 => const cast', () => {
   test('#01 => keeps a string literal', () =>

@@ -1,5 +1,7 @@
-import type { Email } from '#core/features/strings/types';
-import email from '#core/features/strings/typings/email';
+import type { Email } from '@bemedev/core/lib/features/strings/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const email = _typings.strings.email;
 
 test('#01 => main returns the Email shape', () =>
   expectTypeOf(email('a@b.c')).toEqualTypeOf<Email>());

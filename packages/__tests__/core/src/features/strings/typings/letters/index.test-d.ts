@@ -1,5 +1,7 @@
-import type { Letters } from '#core/features/strings/types';
-import index from '#core/features/strings/typings/letters/index';
+import type { Letters } from '@bemedev/core/lib/features/strings/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const index = _typings.strings.letters;
 
 test('#01 => main returns Letters', () =>
   expectTypeOf(index('a')).toEqualTypeOf<Letters>());

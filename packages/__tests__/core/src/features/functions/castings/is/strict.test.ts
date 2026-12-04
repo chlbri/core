@@ -1,4 +1,6 @@
-import strict from '#core/features/functions/castings/is/strict';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const strict = _castings.functions.is.strict;
 
 describe('#00 => strict', () => {
   const ok = (fn: any) => fn.ok === true;

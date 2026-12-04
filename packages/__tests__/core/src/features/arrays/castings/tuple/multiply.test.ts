@@ -1,4 +1,6 @@
-import multiply from '#core/features/arrays/castings/tuple/multiply';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const multiply = _castings.arrays.tuple.multiply;
 
 describe('#01 => multiply', () => {
   test('#01 => repeats a string three times', () =>

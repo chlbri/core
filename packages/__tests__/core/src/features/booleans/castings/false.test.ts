@@ -1,4 +1,6 @@
-import _false from '#core/features/booleans/castings/false';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const _false = _castings.booleans.false;
 
 describe('#01 => false', () => {
   test('#01 => keeps false', () => expect(_false(false)).toBe(false));

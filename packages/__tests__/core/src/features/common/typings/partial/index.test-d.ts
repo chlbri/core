@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/partial/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.partial;
 
 describe('#01 => typings partial', () => {
   test('#01 => makes properties optional', () =>

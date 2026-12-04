@@ -1,5 +1,7 @@
-import fn from '#core/features/common/castings/required/all';
-import deep from '#core/features/common/castings/required/deep';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.required;
+const deep = _castings.common.required.deep;
 
 describe('#01 => required all', () => {
   test('#01 => main removes undefined', () =>

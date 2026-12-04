@@ -1,4 +1,6 @@
-import by from '#core/features/objects/castings/pick/deep/by';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const by = _castings.objects.pick.deep.by;
 
 describe('#01 => pick deep by', () => {
   test('#01 => keeps the value at the root', () =>

@@ -1,4 +1,6 @@
-import forceCast from '#core/features/functions/castings/forceCast';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const forceCast = _castings.functions.forceCast;
 
 describe('#00 => forceCast', () => {
   const obj = { a: 1 };

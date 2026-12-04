@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/required/deep';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.required.deep;
 
 describe('#01 => typings required deep', () => {
   test('#01 => removes nested undefined', () =>

@@ -1,5 +1,7 @@
-import freeze from '#core/features/objects/castings/freeze/all';
-import readonly from '#core/features/objects/castings/readonly/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const freeze = _castings.objects.freeze;
+const readonly = _castings.objects.readonly;
 
 describe('#01 => freeze all alias', () => {
   test('#01 => matches the readonly aggregate', () => expect(freeze).toBe(readonly));

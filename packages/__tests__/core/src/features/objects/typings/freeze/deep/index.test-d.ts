@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/typings/freeze/deep/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const deep = _typings.objects.freeze.deep;
 
 describe('#01 => typings freeze deep', () => {
   test('#01 => makes nested properties readonly', () =>

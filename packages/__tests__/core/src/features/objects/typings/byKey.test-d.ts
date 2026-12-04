@@ -1,4 +1,6 @@
-import byKey from '#core/features/objects/typings/byKey';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const byKey = _typings.objects.byKey;
 
 describe('#01 => typings byKey', () => {
   test('#01 => yields a number', () =>

@@ -1,6 +1,8 @@
-import type { Checker } from '#core/features/functions/types';
-import checker from '#core/features/functions/typings/checker/all';
-import type { Checker2 } from '#types';
+import type { Checker } from '@bemedev/core/lib/features/functions/types';
+import type { Checker2 } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const checker = _typings.functions.checker;
 
 test('#01 => call returns Checker', () =>
   expectTypeOf(checker()).toEqualTypeOf<Checker>());

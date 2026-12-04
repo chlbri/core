@@ -1,4 +1,6 @@
-import forceCast from '#core/features/objects/typings/readonly/forceCast';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const forceCast = _typings.objects.readonly.forceCast;
 
 describe('#01 => typings readonly forceCast', () => {
   test('#01 => yields a readonly object', () =>

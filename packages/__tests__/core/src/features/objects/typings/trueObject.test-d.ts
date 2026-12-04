@@ -1,5 +1,7 @@
-import trueObject from '#core/features/objects/typings/trueObject';
-import type { To } from '#types';
+import type { To } from '@bemedev/core/lib/globals/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const trueObject = _typings.objects.trueObject;
 
 describe('#01 => typings trueObject', () => {
   test('#01 => yields a true object', () =>

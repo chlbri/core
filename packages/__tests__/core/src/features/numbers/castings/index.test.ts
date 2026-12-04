@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers;
 
 describe('#01 => number cast', () => {
   test('#00 => is a function', () => expect(typeof fn).toBe('function'));

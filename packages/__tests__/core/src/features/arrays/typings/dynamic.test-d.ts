@@ -1,4 +1,6 @@
-import dynamic from '#core/features/arrays/typings/dynamic';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const dynamic = _typings.arrays.dynamic;
 
 describe('#01 => typings dynamic', () => {
   test('#01 => keeps a tuple type', () =>

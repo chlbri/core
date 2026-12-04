@@ -1,4 +1,6 @@
-import not from '#core/features/objects/typings/readonly/not/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const not = _typings.objects.readonly.not;
 
 describe('#01 => typings readonly not aggregate', () => {
   describe('#01 => callable', () => {

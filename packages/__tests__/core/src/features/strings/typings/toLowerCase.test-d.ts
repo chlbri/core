@@ -1,4 +1,6 @@
-import toLowerCase from '#core/features/strings/typings/toLowerCase';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const toLowerCase = _typings.strings.toLowerCase;
 
 test('#01 => lowercases a literal', () =>
   expectTypeOf(toLowerCase('ABC')).toEqualTypeOf<'abc'>());

@@ -1,6 +1,8 @@
-import fn from '#core/features/common/typings/readonly/not/all';
-import not from '#core/features/common/typings/readonly/not/index';
-import is from '#core/features/common/typings/readonly/not/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.readonly.not;
+const not = _typings.common.readonly.not;
+const is = _typings.common.readonly.not.is;
 
 describe('#01 => typings readonly not all', () => {
   test('#01 => main removes readonly', () =>

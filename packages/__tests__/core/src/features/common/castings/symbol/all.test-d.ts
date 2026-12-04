@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/symbol/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.symbol;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => symbol;

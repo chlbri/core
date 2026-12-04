@@ -1,4 +1,6 @@
-import startsWith from '#core/features/strings/castings/startsWith';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const startsWith = _castings.strings.startsWith;
 
 describe('#01 => startsWith', () => {
   test('#01 => detects a matching prefix', () => {

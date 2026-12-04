@@ -1,4 +1,6 @@
-import { castings } from '#core/features/strings/castings/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.strings;
 
 test('#01 => main returns a string', () =>
   expectTypeOf(castings('abc')).toEqualTypeOf<string>());

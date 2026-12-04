@@ -1,5 +1,7 @@
-import fn from '#core/features/numbers/castings/digit';
-import type { Digit } from '#core/features/numbers/types';
+import type { Digit } from '@bemedev/core/lib/features/numbers/types';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.digit;
 
 test('#01 => builder returns a cast', () =>
   expectTypeOf(fn()).toEqualTypeOf<

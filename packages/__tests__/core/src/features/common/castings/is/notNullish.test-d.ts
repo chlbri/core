@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/is/notNullish';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.is.notNullish;
 
 describe('#01 => is not nullish', () => {
   test('#01 => is a non-nullish guard', () =>

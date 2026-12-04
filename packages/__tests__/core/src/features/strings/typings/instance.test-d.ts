@@ -1,4 +1,6 @@
-import instance from '#core/features/strings/typings/instance';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const instance = _typings.strings.instance;
 
 test('#01 => main returns a String wrapper', () =>
   expectTypeOf(instance(new String('x'))).toEqualTypeOf<String>());

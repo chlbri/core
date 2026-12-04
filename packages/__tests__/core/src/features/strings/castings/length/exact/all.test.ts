@@ -1,8 +1,10 @@
-import exactAll from '#core/features/strings/castings/length/exact/all';
-import exactIndex from '#core/features/strings/castings/length/exact/index';
-import exactIs from '#core/features/strings/castings/length/exact/is';
-import exactLow from '#core/features/strings/castings/length/exact/low';
-import exactStrict from '#core/features/strings/castings/length/exact/strict';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const exactAll = _castings.strings.length.exact;
+const exactIndex = _castings.strings.length.exact;
+const exactIs = _castings.strings.length.exact.is;
+const exactLow = _castings.strings.length.exact.low;
+const exactStrict = _castings.strings.length.exact;
 
 describe('#01 => exact is', () => {
   test('#01 => rejects a matching length', () => {

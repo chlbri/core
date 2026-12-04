@@ -1,5 +1,7 @@
-import fn from '#core/features/common/castings/partial/all';
-import deep from '#core/features/common/castings/partial/deep';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.partial;
+const deep = _castings.common.partial.deep;
 
 describe('#01 => partial all', () => {
   test('#01 => main makes properties optional', () =>

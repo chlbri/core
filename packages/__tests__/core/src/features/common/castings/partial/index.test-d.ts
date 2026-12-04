@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/partial/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.partial;
 
 describe('#01 => partial cast', () => {
   test('#01 => makes top-level properties optional', () =>

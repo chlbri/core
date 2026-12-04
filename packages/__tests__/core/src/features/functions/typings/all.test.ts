@@ -1,4 +1,6 @@
-import { typings } from '#core/features/functions/typings/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.functions;
 
 describe('#00 => typings all', () => {
   test('#01 => is a function', () => expect(typeof typings).toBe('function'));

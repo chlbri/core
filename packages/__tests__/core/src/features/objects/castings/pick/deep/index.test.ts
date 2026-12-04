@@ -1,4 +1,6 @@
-import pick from '#core/features/objects/castings/pick/deep/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const pick = _castings.objects.pick.deep;
 
 describe('#01 => pick deep', () => {
   test('#01 => keeps the key at the root', () =>

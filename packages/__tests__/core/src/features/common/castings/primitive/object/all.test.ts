@@ -1,6 +1,8 @@
-import fn from '#core/features/common/castings/primitive/object/all';
-import index from '#core/features/common/castings/primitive/object/index';
-import is from '#core/features/common/castings/primitive/object/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.primitive.object;
+const index = _castings.common.primitive.object;
+const is = _castings.common.primitive.object.is;
 
 describe('#01 => primitive object all', () => {
   test('#01 => is the index helper', () => expect(fn).toBe(index));

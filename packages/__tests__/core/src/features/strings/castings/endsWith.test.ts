@@ -1,4 +1,6 @@
-import endsWith from '#core/features/strings/castings/endsWith';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const endsWith = _castings.strings.endsWith;
 
 describe('#01 => endsWith', () => {
   test('#01 => detects a matching suffix', () => {

@@ -1,4 +1,6 @@
-import dynamic from '#core/features/objects/castings/readonly/dynamic';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const dynamic = _castings.objects.readonly.dynamic;
 
 describe('#01 => readonly dynamic', () => {
   test('#01 => returns the same reference', () => {

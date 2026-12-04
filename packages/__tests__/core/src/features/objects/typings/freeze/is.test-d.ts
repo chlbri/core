@@ -1,4 +1,6 @@
-import is from '#core/features/objects/typings/freeze/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.objects.freeze.is;
 
 describe('#01 => typings freeze is', () => {
   test('#01 => yields true for an object', () =>

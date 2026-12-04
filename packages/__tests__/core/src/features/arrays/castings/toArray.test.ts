@@ -1,4 +1,6 @@
-import toArray from '#core/features/arrays/castings/toArray';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const toArray = _castings.arrays.toArray;
 
 describe('#01 => toArray', () => {
   describe('#01 => base call', () => {

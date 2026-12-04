@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/is/nullish';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.is.nullish;
 
 describe('#01 => is nullish', () => {
   test('#01 => accepts null', () => expect(fn(null)).toBe(true));

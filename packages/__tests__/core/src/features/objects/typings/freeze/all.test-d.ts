@@ -1,4 +1,6 @@
-import freeze from '#core/features/objects/typings/freeze/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const freeze = _typings.objects.freeze;
 
 describe('#01 => typings freeze aggregate', () => {
   describe('#01 => callable', () => {

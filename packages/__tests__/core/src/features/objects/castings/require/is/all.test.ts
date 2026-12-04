@@ -1,4 +1,6 @@
-import is from '#core/features/objects/castings/require/is/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.objects.require.is;
 
 describe('#01 => require is aggregate', () => {
   describe('#01 => callable', () => {

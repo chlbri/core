@@ -1,4 +1,6 @@
-import extract from '#core/features/arrays/typings/extract';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const extract = _typings.arrays.extract;
 
 describe('#01 => typings extract', () => {
   test('#01 => keeps a matching literal', () =>

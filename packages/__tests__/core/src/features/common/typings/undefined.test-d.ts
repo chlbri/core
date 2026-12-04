@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/undefined';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.undefined;
 
 type Expected = {
   readonly forceCast: (_?: unknown) => undefined;

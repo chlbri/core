@@ -1,13 +1,15 @@
-import minAll from '#core/features/strings/castings/length/min/all';
-import minIndex from '#core/features/strings/castings/length/min/index';
-import minIs from '#core/features/strings/castings/length/min/is';
-import minLow from '#core/features/strings/castings/length/min/low';
-import minOrEqualAll from '#core/features/strings/castings/length/min/orEqual/all';
-import minOrEqualIndex from '#core/features/strings/castings/length/min/orEqual/index';
-import minOrEqualIs from '#core/features/strings/castings/length/min/orEqual/is';
-import minOrEqualLow from '#core/features/strings/castings/length/min/orEqual/low';
-import minOrEqualStrict from '#core/features/strings/castings/length/min/orEqual/strict';
-import minStrict from '#core/features/strings/castings/length/min/strict';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const minAll = _castings.strings.length.min;
+const minIndex = _castings.strings.length.min;
+const minIs = _castings.strings.length.min.is;
+const minLow = _castings.strings.length.min.low;
+const minOrEqualAll = _castings.strings.length.min.orEqual;
+const minOrEqualIndex = _castings.strings.length.min.orEqual;
+const minOrEqualIs = _castings.strings.length.min.orEqual.is;
+const minOrEqualLow = _castings.strings.length.min.orEqual.low;
+const minOrEqualStrict = _castings.strings.length.min.orEqual;
+const minStrict = _castings.strings.length.min;
 
 describe('#01 => min is', () => {
   test('#01 => accepts a longer value', () => {

@@ -1,7 +1,9 @@
-import fn from '#core/features/common/castings/readonly/all';
-import deep from '#core/features/common/castings/readonly/deep/all';
-import index from '#core/features/common/castings/readonly/index';
-import not from '#core/features/common/castings/readonly/not';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.readonly;
+const deep = _castings.common.readonly.deep;
+const index = _castings.common.readonly;
+const not = _castings.common.readonly.not;
 
 describe('#01 => readonly all', () => {
   test('#01 => is the index helper', () => expect(fn).toBe(index));

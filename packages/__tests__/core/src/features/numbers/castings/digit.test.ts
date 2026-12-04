@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/digit';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.digit;
 
 describe('#01 => digit cast', () => {
   const digit = fn();

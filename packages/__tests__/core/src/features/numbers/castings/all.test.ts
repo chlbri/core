@@ -1,4 +1,6 @@
-import { castings } from '#core/features/numbers/castings/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.numbers;
 
 describe('#01 => castings', () => {
   test('#00 => is a function', () => expect(typeof castings).toBe('function'));

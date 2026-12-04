@@ -1,5 +1,7 @@
-import type { Fn } from '#core/features/functions/types';
-import dynamic from '#core/features/functions/typings/dynamic';
+import type { Fn } from '@bemedev/core/lib/features/functions/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const dynamic = _typings.functions.dynamic;
 
 test('#01 => returns Fn', () =>
   expectTypeOf(dynamic<[number], string>(1, 'a')).toEqualTypeOf<

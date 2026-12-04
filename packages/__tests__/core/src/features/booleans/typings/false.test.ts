@@ -1,4 +1,6 @@
-import _false from '#core/features/booleans/typings/false';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const _false = _typings.booleans.false;
 
 describe('#01 => false', () => {
   test('#01 => is a function', () => expect(typeof _false).toBe('function'));

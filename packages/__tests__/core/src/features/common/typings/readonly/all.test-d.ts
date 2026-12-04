@@ -1,7 +1,9 @@
-import fn from '#core/features/common/typings/readonly/all';
-import deep from '#core/features/common/typings/readonly/deep/all';
-import is from '#core/features/common/typings/readonly/is';
-import not from '#core/features/common/typings/readonly/not/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.readonly;
+const deep = _typings.common.readonly.deep;
+const is = _typings.common.readonly.is;
+const not = _typings.common.readonly.not;
 
 describe('#01 => typings readonly all', () => {
   test('#01 => main adds shallow readonly', () =>

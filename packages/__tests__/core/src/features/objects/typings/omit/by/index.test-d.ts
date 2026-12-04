@@ -1,4 +1,6 @@
-import by from '#core/features/objects/typings/omit/by/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const by = _typings.objects.omit.by;
 
 describe('#01 => typings omit by', () => {
   test('#01 => removes a value-typed property', () =>

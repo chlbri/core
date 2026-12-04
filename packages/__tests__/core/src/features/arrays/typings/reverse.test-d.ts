@@ -1,4 +1,6 @@
-import reverse from '#core/features/arrays/typings/reverse';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const reverse = _typings.arrays.reverse;
 
 describe('#01 => typings reverse', () => {
   test('#01 => reverses a literal tuple', () =>

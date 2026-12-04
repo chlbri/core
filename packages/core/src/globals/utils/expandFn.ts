@@ -22,7 +22,18 @@ type _ExpandFnTyped_F = <const T extends Fn>(
 
 const _expandFn: _ExpandFn_F = (main, extensions) => {
   const out: any = main;
-  if (extensions) Object.assign(out, extensions);
+  if (extensions) {
+    // Define instead of assign so read-only function properties such as
+    // `length` and `name` can be replaced by extension members.
+    for (const key of Reflect.ownKeys(extensions)) {
+      Object.defineProperty(out, key, {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        value: (extensions as Record<PropertyKey, unknown>)[key],
+      });
+    }
+  }
   return out;
 };
 // #endregion

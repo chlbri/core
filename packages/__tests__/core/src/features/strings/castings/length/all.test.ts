@@ -1,7 +1,9 @@
-import lengthAll from '#core/features/strings/castings/length/all';
-import lengthIndex from '#core/features/strings/castings/length/index';
-import lengthLow from '#core/features/strings/castings/length/low';
-import lengthTyped from '#core/features/strings/castings/length/typed';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const lengthAll = _castings.strings.length;
+const lengthIndex = _castings.strings.length;
+const lengthLow = _castings.strings.length.low;
+const lengthTyped = _castings.strings.length;
 
 describe('#01 => length main', () => {
   test('#00 => is a function', () => expect(typeof lengthAll).toBe('function'));

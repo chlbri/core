@@ -1,4 +1,6 @@
-import compareAll from '#core/features/strings/castings/length/compare/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const compareAll = _castings.strings.length.compare;
 
 test('#01 => returns -1 when shorter', () =>
   expectTypeOf(compareAll('ab', 'abc')).toEqualTypeOf<-1>());

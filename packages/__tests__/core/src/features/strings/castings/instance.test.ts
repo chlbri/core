@@ -1,4 +1,6 @@
-import instance from '#core/features/strings/castings/instance';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const instance = _castings.strings.instance;
 
 describe('#01 => instance', () => {
   test('#01 => returns a String wrapper unchanged', () => {

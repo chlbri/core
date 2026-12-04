@@ -1,8 +1,10 @@
-import concatAll from '#core/features/strings/castings/concat/all';
-import concatIndex from '#core/features/strings/castings/concat/index';
-import concatLow from '#core/features/strings/castings/concat/low';
-import concatTyped from '#core/features/strings/castings/concat/typed';
-import concatUtil from '#core/features/strings/castings/concat/utils';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const concatAll = _castings.strings.concat;
+const concatIndex = _castings.strings.concat;
+const concatLow = _castings.strings.concat.low;
+const concatTyped = _castings.strings.concat;
+const concatUtil = _castings.strings.concat.withSeparator.low;
 
 describe('#01 => concat main', () => {
   test('#00 => is a function', () => expect(typeof concatAll).toBe('function'));

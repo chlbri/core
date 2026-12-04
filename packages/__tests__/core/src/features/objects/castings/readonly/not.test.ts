@@ -1,4 +1,6 @@
-import not from '#core/features/objects/castings/readonly/not';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const not = _castings.objects.readonly.not;
 
 describe('#01 => readonly not', () => {
   test('#01 => returns the same reference', () => {

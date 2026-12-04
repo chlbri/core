@@ -1,4 +1,4 @@
-import index from '#core/features/arrays/typings/index';
+import index from '@bemedev/core/lib/features/arrays/typings/index';
 
 describe('#01 => typings index', () => {
   test('#01 => collects element types into an array', () =>

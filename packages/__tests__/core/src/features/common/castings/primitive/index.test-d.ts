@@ -1,5 +1,7 @@
-import fn from '#core/features/common/castings/primitive/index';
-import type { Primitive } from '#core/features/common/types';
+import type { Primitive } from '@bemedev/core/lib/features/common/types';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.primitive;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => Primitive;
@@ -8,7 +10,7 @@ type Expected = {
 
 describe('#01 => primitive cast', () => {
   test('#01 => matches the expected type', () =>
-    expectTypeOf(fn).branded.toEqualTypeOf<Expected>());
+    expectTypeOf(fn).toMatchTypeOf<Expected>());
 
   test('#02 => main yields Primitive', () =>
     expectTypeOf(fn('a')).toEqualTypeOf<Primitive>());

@@ -1,4 +1,6 @@
-import freeze from '#core/features/arrays/castings/freeze';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const freeze = _castings.arrays.freeze;
 
 describe('#01 => freeze', () => {
   const frozen = freeze(1, 2, 3);

@@ -1,4 +1,6 @@
-import _true from '#core/features/booleans/castings/true';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const _true = _castings.booleans.true;
 
 describe('#01 => true', () => {
   test('#01 => keeps true', () => expect(_true(true)).toBe(true));

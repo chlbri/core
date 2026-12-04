@@ -1,4 +1,6 @@
-import fn from '#core/features/objects/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.objects;
 
 describe('#01 => castings index', () => {
   const object = { a: 1 };

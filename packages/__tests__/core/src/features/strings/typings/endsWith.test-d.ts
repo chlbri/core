@@ -1,4 +1,6 @@
-import endsWith from '#core/features/strings/typings/endsWith';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const endsWith = _typings.strings.endsWith;
 
 test('#01 => returns true on a match', () =>
   expectTypeOf(endsWith('abc', 'bc')).toEqualTypeOf<true>());

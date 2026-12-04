@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/typings/pick/deep/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const deep = _typings.objects.pick.deep;
 
 describe('#01 => typings pick deep aggregate', () => {
   describe('#01 => callable', () => {

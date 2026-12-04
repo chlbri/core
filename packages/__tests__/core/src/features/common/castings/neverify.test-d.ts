@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/neverify';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.neverify;
 
 describe('#01 => neverify cast', () => {
   test('#01 => keeps a number', () => expectTypeOf(fn(1)).toEqualTypeOf<number>());

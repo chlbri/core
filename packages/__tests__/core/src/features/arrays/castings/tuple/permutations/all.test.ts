@@ -1,4 +1,6 @@
-import permutations from '#core/features/arrays/castings/tuple/permutations/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const permutations = _castings.arrays.tuple.permutations;
 
 describe('#01 => permutations aggregate', () => {
   describe('#01 => callable', () => {

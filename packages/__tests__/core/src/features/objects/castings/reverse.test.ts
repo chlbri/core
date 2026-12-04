@@ -1,4 +1,6 @@
-import reverse from '#core/features/objects/castings/reverse';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const reverse = _castings.objects.reverse;
 
 describe('#01 => reverse', () => {
   test('#01 => swaps keys and values', () =>

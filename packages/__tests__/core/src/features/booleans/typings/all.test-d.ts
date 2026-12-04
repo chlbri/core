@@ -1,4 +1,6 @@
-import { typings } from '#core/features/booleans/typings/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.booleans;
 
 type ExpectedTrue = object & {
   readonly forceCast: (_?: unknown) => true;

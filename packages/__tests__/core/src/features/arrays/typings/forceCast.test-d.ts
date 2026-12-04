@@ -1,4 +1,6 @@
-import forceCast from '#core/features/arrays/typings/forceCast';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const forceCast = _typings.arrays.forceCast;
 
 describe('#01 => typings forceCast', () => {
   test('#01 => yields an unknown array', () =>

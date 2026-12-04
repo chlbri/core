@@ -1,4 +1,4 @@
-import castings from '#core/features/functions/castings/index';
+import castings from '@bemedev/core/lib/features/functions/castings/index';
 
 describe('#00 => castings', () => {
   const fn = () => 1;

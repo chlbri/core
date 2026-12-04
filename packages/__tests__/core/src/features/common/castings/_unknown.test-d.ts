@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/_unknown';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.unknown;
 
 describe('#01 => unknown cast', () => {
   test('#01 => matches the generic signature', () =>

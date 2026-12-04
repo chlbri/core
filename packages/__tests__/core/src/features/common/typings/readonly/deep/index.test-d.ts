@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/readonly/deep/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.readonly.deep;
 
 describe('#01 => typings readonly deep', () => {
   test('#01 => makes nested properties readonly', () =>

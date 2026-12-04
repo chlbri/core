@@ -1,4 +1,6 @@
-import forceCast from '#core/features/functions/castings/checker/forceCast';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const forceCast = _castings.functions.checker.forceCast;
 
 describe('#00 => checker forceCast', () => {
   const check = (v: unknown): v is number => typeof v === 'number';

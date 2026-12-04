@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/typings/require/is/deep';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const deep = _typings.objects.require.is.deep;
 
 describe('#01 => typings require is deep', () => {
   test('#01 => yields true for a fully required object', () =>

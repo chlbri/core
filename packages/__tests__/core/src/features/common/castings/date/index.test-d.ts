@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/date/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.date;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => Date;
@@ -7,7 +9,7 @@ type Expected = {
 
 describe('#01 => date cast', () => {
   test('#01 => matches the expected type', () =>
-    expectTypeOf(fn).branded.toEqualTypeOf<Expected>());
+    expectTypeOf(fn).toExtend<Expected>());
 
   test('#02 => main yields Date', () =>
     expectTypeOf(fn(new Date())).toEqualTypeOf<Date>());

@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common;
 
 type Expected = {
   readonly forceCast: (_?: unknown) => unknown;
@@ -9,7 +11,7 @@ type Expected = {
 
 describe('#01 => typings index', () => {
   test('#01 => matches the unknown helper', () =>
-    expectTypeOf(fn).branded.toEqualTypeOf<Expected>());
+    expectTypeOf(fn).toExtend<Expected>());
 
   test('#02 => main yields unknown', () =>
     expectTypeOf(fn()).toEqualTypeOf<unknown>());

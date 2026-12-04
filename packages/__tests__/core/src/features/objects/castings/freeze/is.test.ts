@@ -1,5 +1,7 @@
-import is from '#core/features/objects/castings/freeze/is';
-import readonlyIs from '#core/features/objects/castings/readonly/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.objects.freeze.is;
+const readonlyIs = _castings.objects.readonly.is;
 
 describe('#01 => freeze is alias', () => {
   test('#01 => matches the readonly is', () => expect(is).toBe(readonlyIs));

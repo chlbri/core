@@ -1,4 +1,6 @@
-import index from '#core/features/strings/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const index = _typings.strings;
 
 test('#01 => main returns a string', () =>
   expectTypeOf(index('abc')).toEqualTypeOf<string>());

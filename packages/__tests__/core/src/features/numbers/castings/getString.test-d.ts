@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/castings/getString';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.numbers.getString;
 
 test('#01 => converts an integer literal', () =>
   expectTypeOf(fn(42)).toEqualTypeOf<'42'>());

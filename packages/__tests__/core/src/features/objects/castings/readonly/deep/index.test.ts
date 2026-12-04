@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/castings/readonly/deep/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const deep = _castings.objects.readonly.deep;
 
 describe('#01 => readonly deep', () => {
   const nested = { b: 2 };

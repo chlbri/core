@@ -1,4 +1,6 @@
-import is from '#core/features/functions/castings/checker/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.functions.checker.is;
 
 describe('#00 => checker is', () => {
   test('#01 => single-param arrow is a checker', () =>

@@ -1,4 +1,6 @@
-import _const from '#core/features/objects/typings/require/const';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const _const = _typings.objects.require.const;
 
 describe('#01 => typings require const', () => {
   test('#01 => intersects two literal objects', () =>

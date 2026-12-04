@@ -1,4 +1,6 @@
-import by from '#core/features/objects/castings/pick/by';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const by = _castings.objects.pick.by;
 
 describe('#01 => pick by', () => {
   test('#01 => keeps the listed values', () =>

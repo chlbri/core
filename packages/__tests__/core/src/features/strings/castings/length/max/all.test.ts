@@ -1,13 +1,15 @@
-import maxAll from '#core/features/strings/castings/length/max/all';
-import maxIndex from '#core/features/strings/castings/length/max/index';
-import maxIs from '#core/features/strings/castings/length/max/is';
-import maxLow from '#core/features/strings/castings/length/max/low';
-import maxOrEqualAll from '#core/features/strings/castings/length/max/orEqual/all';
-import maxOrEqualIndex from '#core/features/strings/castings/length/max/orEqual/index';
-import maxOrEqualIs from '#core/features/strings/castings/length/max/orEqual/is';
-import maxOrEqualLow from '#core/features/strings/castings/length/max/orEqual/low';
-import maxOrEqualStrict from '#core/features/strings/castings/length/max/orEqual/strict';
-import maxStrict from '#core/features/strings/castings/length/max/strict';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const maxAll = _castings.strings.length.max;
+const maxIndex = _castings.strings.length.max;
+const maxIs = _castings.strings.length.max.is;
+const maxLow = _castings.strings.length.max.low;
+const maxOrEqualAll = _castings.strings.length.max.orEqual;
+const maxOrEqualIndex = _castings.strings.length.max.orEqual;
+const maxOrEqualIs = _castings.strings.length.max.orEqual.is;
+const maxOrEqualLow = _castings.strings.length.max.orEqual.low;
+const maxOrEqualStrict = _castings.strings.length.max.orEqual;
+const maxStrict = _castings.strings.length.max;
 
 describe('#01 => max is', () => {
   test('#01 => rejects a shorter value', () => {

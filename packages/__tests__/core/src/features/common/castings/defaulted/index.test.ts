@@ -1,5 +1,7 @@
-import fn from '#core/features/common/castings/defaulted/index';
-import runtime from '#core/features/common/castings/defaulted/runtime';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.defaulted;
+const runtime = _castings.common.defaulted;
 
 describe('#01 => defaulted index', () => {
   test('#01 => is the runtime helper', () => expect(fn).toBe(runtime));

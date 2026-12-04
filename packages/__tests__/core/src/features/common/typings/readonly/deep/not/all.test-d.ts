@@ -1,6 +1,8 @@
-import fn from '#core/features/common/typings/readonly/deep/not/all';
-import not from '#core/features/common/typings/readonly/deep/not/index';
-import is from '#core/features/common/typings/readonly/deep/not/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.readonly.deep.not;
+const not = _typings.common.readonly.deep.not;
+const is = _typings.common.readonly.deep.not.is;
 
 describe('#01 => typings readonly deep not all', () => {
   test('#01 => main removes nested readonly', () =>

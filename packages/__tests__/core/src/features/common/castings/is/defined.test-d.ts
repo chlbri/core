@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/is/defined';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.is.defined;
 
 describe('#01 => is defined', () => {
   test('#01 => is a NonNullable guard', () =>

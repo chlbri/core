@@ -1,4 +1,6 @@
-import forceCast from '#core/features/objects/castings/readonly/forceCast';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const forceCast = _castings.objects.readonly.forceCast;
 
 describe('#01 => readonly forceCast', () => {
   test('#01 => returns the same reference', () => {

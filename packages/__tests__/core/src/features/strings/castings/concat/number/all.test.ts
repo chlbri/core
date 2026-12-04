@@ -1,8 +1,10 @@
-import numberAll from '#core/features/strings/castings/concat/number/all';
-import numberChar from '#core/features/strings/castings/concat/number/char';
-import numberIndex from '#core/features/strings/castings/concat/number/index';
-import numberLow from '#core/features/strings/castings/concat/number/low';
-import numberTyped from '#core/features/strings/castings/concat/number/typed';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const numberAll = _castings.strings.concat.number;
+const numberChar = _castings.strings.concat.number.char;
+const numberIndex = _castings.strings.concat.number;
+const numberLow = _castings.strings.concat.number.low;
+const numberTyped = _castings.strings.concat.number;
 
 describe('#01 => number main', () => {
   test('#00 => is a function', () => expect(typeof numberAll).toBe('function'));

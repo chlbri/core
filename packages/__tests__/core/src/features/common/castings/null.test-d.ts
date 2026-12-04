@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/null';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.null;
 
 type Expected = {
   readonly forceCast: (arg: unknown) => null;

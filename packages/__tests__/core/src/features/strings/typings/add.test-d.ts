@@ -1,4 +1,6 @@
-import add from '#core/features/strings/typings/add';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const add = _typings.strings.add;
 
 test('#01 => wraps between prefix and suffix', () =>
   expectTypeOf(add('abc', '[', ']')).toEqualTypeOf<'[abc]'>());

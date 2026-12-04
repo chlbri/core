@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/neverify';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.neverify;
 
 describe('#01 => typings neverify', () => {
   test('#01 => yields false for a string', () =>

@@ -1,4 +1,6 @@
-import union from '#core/features/arrays/typings/indexes/union';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const union = _typings.arrays.indexes.union;
 
 describe('#01 => typings indexes union', () => {
   test('#01 => three indexes', () =>

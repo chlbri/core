@@ -1,4 +1,6 @@
-import rangeAll from '#core/features/strings/castings/length/range/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const rangeAll = _castings.strings.length.range;
 
 test('#01 => exclusive is returns a boolean', () =>
   expectTypeOf(rangeAll.exclusive.is(1, 3, 'ab')).toEqualTypeOf<boolean>());

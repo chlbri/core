@@ -1,5 +1,10 @@
-import fn from '#core/features/common/castings/primitive/all';
-import type { Primitive, PrimitiveObject } from '#core/features/common/types';
+import type {
+  Primitive,
+  PrimitiveObject,
+} from '@bemedev/core/lib/features/common/types';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.primitive;
 
 describe('#01 => primitive all', () => {
   test('#01 => main yields Primitive', () =>

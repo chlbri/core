@@ -1,5 +1,7 @@
-import fn from '#core/features/common/typings/extract/all';
-import const_ from '#core/features/common/typings/extract/const';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.extract;
+const const_ = _typings.common.extract.const;
 
 describe('#01 => typings extract all', () => {
   test('#01 => main keeps a matched type', () =>

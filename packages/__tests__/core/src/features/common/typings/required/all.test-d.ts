@@ -1,6 +1,8 @@
-import fn from '#core/features/common/typings/required/all';
-import deep from '#core/features/common/typings/required/deep';
-import is from '#core/features/common/typings/required/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.required;
+const deep = _typings.common.required.deep;
+const is = _typings.common.required.is;
 
 describe('#01 => typings required all', () => {
   test('#01 => main makes properties required', () =>

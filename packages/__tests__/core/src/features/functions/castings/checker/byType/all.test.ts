@@ -1,4 +1,6 @@
-import byType from '#core/features/functions/castings/checker/byType/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const byType = _castings.functions.checker.byType;
 
 describe('#00 => byType all', () => {
   const check = (v: unknown): v is number => typeof v === 'number';

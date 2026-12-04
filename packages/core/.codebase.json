@@ -1,5 +1,5 @@
 {
-  "STATS": { "files": 488, "imports": 1009, "exports": 1088 },
+  "STATS": { "files": 488, "imports": 1009, "exports": 1097 },
   "CODEBASE_ANALYSIS": {
     "features/arrays/castings/all": {
       "imports": [
@@ -3249,7 +3249,7 @@
         }
       ],
       "relativePath": "features/functions/castings/all.ts",
-      "text": "import { expandFn } from '../../../globals/utils/expandFn';\nimport checker from './checker/all';\nimport dynamic from './dynamic';\nimport forceCast from './forceCast';\nimport _index from './index';\nimport is from './is/all';\n\n/**\n * Aggregated runtime casting helpers.\n *\n * Extends the base casting factory with:\n * - `is`: function type guard, including a strict variant;\n * - `forceCast`: casts any value to a function type;\n * - `dynamic`: exposes a function subtype unchanged;\n * - `checker`: checker-specific cast helpers.\n *\n * @see -- type {@linkcode FnBasic}\n */\n/**\n * castings const - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nconst castings = expandFn(_index, { is, forceCast, dynamic, checker });\n\nexport default castings;\n\n    ",
+      "text": "import { expandFn } from '../../../globals/utils/expandFn';\nimport checker from './checker/all';\nimport dynamic from './dynamic';\nimport forceCast from './forceCast';\nimport _index from './index';\nimport is from './is/all';\n\n/**\n * Aggregated runtime casting helpers.\n *\n * Extends the base casting factory with:\n * - `is`: function type guard, including a strict variant;\n * - `forceCast`: casts any value to a function type;\n * - `dynamic`: exposes a function subtype unchanged;\n * - `checker`: checker-specific cast helpers.\n *\n * @see -- type {@linkcode FnBasic}\n */\n/**\n * castings variable - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport const castings = expandFn(_index, { is, forceCast, dynamic, checker });\n\nexport default castings;\n\n    ",
       "exports": []
     },
     "features/functions/castings/checker/all": {
@@ -9558,7 +9558,7 @@
     "globals/castings": {
       "imports": [],
       "relativePath": "globals/castings.ts",
-      "text": "export { castings as arrays } from '../features/arrays/castings/all';\nexport { castings as common } from '../features/common/castings/all';\n// export { castings as functions } from '../features/functions/castings/all';\nexport { castings as numbers } from '../features/numbers/castings/all';\nexport { castings as objects } from '../features/objects/castings/all';\n// export { castings as promises } from '../features/promises/castings/all';\nexport { castings as strings } from '../features/strings/castings/all';\n",
+      "text": "export { castings as arrays } from '../features/arrays/castings/all';\nexport { castings as booleans } from '../features/booleans/castings/all';\nexport { castings as common } from '../features/common/castings/all';\nexport { castings as functions } from '../features/functions/castings/all';\nexport { castings as numbers } from '../features/numbers/castings/all';\nexport { castings as objects } from '../features/objects/castings/all';\n// export { castings as promises } from '../features/promises/castings/all';\nexport { castings as strings } from '../features/strings/castings/all';\n",
       "exports": [
         {
           "name": "arrays",
@@ -9567,10 +9567,22 @@
           "moduleSpecifier": "../features/arrays/castings/all"
         },
         {
+          "name": "booleans",
+          "kind": "named",
+          "text": "export { castings as booleans } from '../features/booleans/castings/all';",
+          "moduleSpecifier": "../features/booleans/castings/all"
+        },
+        {
           "name": "common",
           "kind": "named",
           "text": "export { castings as common } from '../features/common/castings/all';",
           "moduleSpecifier": "../features/common/castings/all"
+        },
+        {
+          "name": "functions",
+          "kind": "named",
+          "text": "export { castings as functions } from '../features/functions/castings/all';",
+          "moduleSpecifier": "../features/functions/castings/all"
         },
         {
           "name": "numbers",
@@ -9657,7 +9669,7 @@
     "globals/typings": {
       "imports": [],
       "relativePath": "globals/typings.ts",
-      "text": "export { typings as arrays } from '../features/arrays/typings/all';\nexport { typings as common } from '../features/common/typings/all';\n// export { typings as functions } from '../features/functions/typings/all';\nexport { typings as numbers } from '../features/numbers/typings/all';\nexport { typings as objects } from '../features/objects/typings/all';\n// export { typings as promises } from '../features/promises/typings/all';\nexport { typings as strings } from '../features/strings/typings/all';\n",
+      "text": "export { typings as arrays } from '../features/arrays/typings/all';\nexport { typings as booleans } from '../features/booleans/typings/all';\nexport { typings as common } from '../features/common/typings/all';\nexport { typings as functions } from '../features/functions/typings/all';\nexport { typings as numbers } from '../features/numbers/typings/all';\nexport { typings as objects } from '../features/objects/typings/all';\n// export { typings as promises } from '../features/promises/typings/all';\nexport { typings as strings } from '../features/strings/typings/all';\n",
       "exports": [
         {
           "name": "arrays",
@@ -9666,10 +9678,22 @@
           "moduleSpecifier": "../features/arrays/typings/all"
         },
         {
+          "name": "booleans",
+          "kind": "named",
+          "text": "export { typings as booleans } from '../features/booleans/typings/all';",
+          "moduleSpecifier": "../features/booleans/typings/all"
+        },
+        {
           "name": "common",
           "kind": "named",
           "text": "export { typings as common } from '../features/common/typings/all';",
           "moduleSpecifier": "../features/common/typings/all"
+        },
+        {
+          "name": "functions",
+          "kind": "named",
+          "text": "export { typings as functions } from '../features/functions/typings/all';",
+          "moduleSpecifier": "../features/functions/typings/all"
         },
         {
           "name": "numbers",
@@ -9750,7 +9774,7 @@
         }
       ],
       "relativePath": "globals/utils/expandFn.ts",
-      "text": "import type { Equals } from '../../features/common/types';\nimport type { Fn, FnBasic, OnlyFn } from '../../features/functions/types';\nimport type { EmptyO } from '../../features/objects/types';\n\n/**\n * GetObject type - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport type GetObject<T extends Fn> = { [K in keyof T]: T[K] };\n\n/**\n * TypedArgs type - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport type TypedArgs<\n  T extends Fn,\n  G extends GetObject<T> = GetObject<T>,\n  F extends OnlyFn<T> = OnlyFn<T>,\n> = Equals<G, EmptyO> extends true ? [main: F] : [main: F, extension: G];\n\n// #region Cooking\ntype _ExpandFn_F = <const Main extends Fn, const Tr extends object = object>(\n  main: Main,\n  extensions?: Tr,\n) => FnBasic<Main, Tr>;\n\ntype _ExpandFnTyped_F = <const T extends Fn>(\n  ...args: TypedArgs<T>\n) => FnBasic<OnlyFn<T>, GetObject<T>>;\n\nconst _expandFn: _ExpandFn_F = (main, extensions) => {\n  const out: any = main;\n  if (extensions) Object.assign(out, extensions);\n  return out;\n};\n// #endregion\n\n/**\n * ExpandFn_F type - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport type ExpandFn_F = FnBasic<_ExpandFn_F, { readonly typed: _ExpandFnTyped_F }>;\n\n/**\n * expandFn variable - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport const expandFn: ExpandFn_F = _expandFn(_expandFn, {\n  typed: _expandFn as _ExpandFnTyped_F,\n});\n\n    ",
+      "text": "import type { Equals } from '../../features/common/types';\nimport type { Fn, FnBasic, OnlyFn } from '../../features/functions/types';\nimport type { EmptyO } from '../../features/objects/types';\n\n/**\n * GetObject type - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport type GetObject<T extends Fn> = { [K in keyof T]: T[K] };\n\n/**\n * TypedArgs type - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport type TypedArgs<\n  T extends Fn,\n  G extends GetObject<T> = GetObject<T>,\n  F extends OnlyFn<T> = OnlyFn<T>,\n> = Equals<G, EmptyO> extends true ? [main: F] : [main: F, extension: G];\n\n// #region Cooking\ntype _ExpandFn_F = <const Main extends Fn, const Tr extends object = object>(\n  main: Main,\n  extensions?: Tr,\n) => FnBasic<Main, Tr>;\n\ntype _ExpandFnTyped_F = <const T extends Fn>(\n  ...args: TypedArgs<T>\n) => FnBasic<OnlyFn<T>, GetObject<T>>;\n\nconst _expandFn: _ExpandFn_F = (main, extensions) => {\n  const out: any = main;\n  if (extensions) {\n    // Define instead of assign so read-only function properties such as\n    // `length` and `name` can be replaced by extension members.\n    for (const key of Reflect.ownKeys(extensions)) {\n      Object.defineProperty(out, key, {\n        configurable: true,\n        enumerable: true,\n        writable: true,\n        value: (extensions as Record<PropertyKey, unknown>)[key],\n      });\n    }\n  }\n  return out;\n};\n// #endregion\n\n/**\n * ExpandFn_F type - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport type ExpandFn_F = FnBasic<_ExpandFn_F, { readonly typed: _ExpandFnTyped_F }>;\n\n/**\n * expandFn variable - Auto-generated expression\n * \n * ⚠️ WARNING: This expression is auto-generated and should not be modified.\n * Any manual changes will be overwritten during the next generation.\n * \n * @generated\n * @readonly\n * @author chlbri (bri_lvi@icloud.com)\n */\nexport const expandFn: ExpandFn_F = _expandFn(_expandFn, {\n  typed: _expandFn as _ExpandFnTyped_F,\n});\n\n    ",
       "exports": []
     },
     "globals/utils/identity": {

@@ -1,4 +1,6 @@
-import type from '#core/features/objects/castings/type';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const type = _castings.objects.type;
 
 describe('#01 => type', () => {
   test('#01 => equals the Object constructor', () => expect(type).toBe(Object));

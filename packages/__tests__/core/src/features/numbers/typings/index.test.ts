@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.numbers;
 
 describe('#01 => number typing', () => {
   test('#00 => is a function', () => expect(typeof fn).toBe('function'));

@@ -1,8 +1,10 @@
-import lettersAll from '#core/features/strings/castings/letters/all';
-import lettersIndex from '#core/features/strings/castings/letters/index';
-import lettersIs from '#core/features/strings/castings/letters/is';
-import lettersLower from '#core/features/strings/castings/letters/lower';
-import lettersUpper from '#core/features/strings/castings/letters/upper';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const lettersAll = _castings.strings.letters;
+const lettersIndex = _castings.strings.letters;
+const lettersIs = _castings.strings.letters.is;
+const lettersLower = _castings.strings.letters.lower;
+const lettersUpper = _castings.strings.letters.upper;
 
 test('#01 => main returns a letter', () =>
   expectTypeOf(lettersAll('a')).toEqualTypeOf<

@@ -1,4 +1,6 @@
-import freeze from '#core/features/arrays/typings/freeze';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const freeze = _typings.arrays.freeze;
 
 describe('#01 => typings freeze', () => {
   test('#01 => makes a tuple readonly', () =>

@@ -1,4 +1,6 @@
-import pick from '#core/features/objects/typings/pick/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const pick = _typings.objects.pick;
 
 describe('#01 => typings pick', () => {
   test('#01 => keeps a key', () =>

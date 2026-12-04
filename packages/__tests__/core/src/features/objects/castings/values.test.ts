@@ -1,4 +1,6 @@
-import values from '#core/features/objects/castings/values';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const values = _castings.objects.values;
 
 describe('#01 => values', () => {
   test('#01 => returns an empty array', () => expect(values({})).toEqual([]));

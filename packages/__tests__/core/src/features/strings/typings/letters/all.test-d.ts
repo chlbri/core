@@ -3,7 +3,9 @@ import type {
   LowerLetters,
   UpperLetters,
 } from '#core/features/strings/types';
-import letters from '#core/features/strings/typings/letters/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const letters = _typings.strings.letters;
 
 test('#01 => main returns Letters', () =>
   expectTypeOf(letters('a')).toEqualTypeOf<Letters>());

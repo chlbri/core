@@ -1,4 +1,6 @@
-import castings from '#core/features/functions/castings/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.functions;
 
 describe('#00 => castings', () => {
   const fn = () => 1;

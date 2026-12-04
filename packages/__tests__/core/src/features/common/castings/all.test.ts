@@ -1,5 +1,7 @@
-import { castings } from '#core/features/common/castings/all';
-import runtime from '#core/features/common/castings/defaulted/runtime';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.common;
+const runtime = _castings.common.defaulted;
 
 describe('#01 => castings aggregate', () => {
   test('#01 => is a function', () => expect(typeof castings).toBe('function'));

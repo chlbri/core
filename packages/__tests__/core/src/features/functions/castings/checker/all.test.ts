@@ -1,4 +1,6 @@
-import checker from '#core/features/functions/castings/checker/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const checker = _castings.functions.checker;
 
 describe('#00 => checker all', () => {
   const check = (v: unknown): v is number => typeof v === 'number';

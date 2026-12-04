@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/required/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.required;
 
 describe('#01 => required cast', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

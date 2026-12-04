@@ -1,4 +1,6 @@
-import is from '#core/features/booleans/typings/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.booleans.is;
 
 describe('#01 => is', () => {
   test('#01 => matches the expected signature', () =>

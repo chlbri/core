@@ -1,4 +1,6 @@
-import booleanType from '#core/features/booleans/castings/type';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const booleanType = _castings.booleans.type;
 
 describe('#01 => type', () => {
   test('#01 => is Boolean', () => expect(booleanType).toBe(Boolean));

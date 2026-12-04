@@ -1,4 +1,6 @@
-import low from '#core/features/arrays/typings/low';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const low = _typings.arrays.low;
 
 describe('#01 => typings low', () => {
   test('#01 => numbers become a number array', () =>

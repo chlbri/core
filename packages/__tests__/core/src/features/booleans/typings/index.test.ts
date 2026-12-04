@@ -1,4 +1,6 @@
-import _index from '#core/features/booleans/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const _index = _typings.booleans;
 
 describe('#01 => index', () => {
   test('#01 => is a function', () => expect(typeof _index).toBe('function'));

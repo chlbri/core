@@ -1,4 +1,6 @@
-import is from '#core/features/arrays/typings/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.arrays.is;
 
 describe('#01 => typings is', () => {
   test('#01 => mutable array is true', () =>

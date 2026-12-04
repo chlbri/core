@@ -1,4 +1,6 @@
-import is from '#core/features/objects/castings/readonly/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.objects.readonly.is;
 
 describe('#01 => readonly is', () => {
   test('#01 => detects a frozen object', () =>

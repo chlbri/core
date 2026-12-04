@@ -1,4 +1,6 @@
-import type_ from '#core/features/objects/typings/readonly/type';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const type_ = _typings.objects.readonly.type;
 
 describe('#01 => typings readonly type', () => {
   test('#01 => yields a readonly object', () =>

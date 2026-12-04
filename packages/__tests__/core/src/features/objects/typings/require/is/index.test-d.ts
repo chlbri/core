@@ -1,4 +1,6 @@
-import is from '#core/features/objects/typings/require/is/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.objects.require.is;
 
 describe('#01 => typings require is', () => {
   test('#01 => yields true for a satisfied shape', () =>

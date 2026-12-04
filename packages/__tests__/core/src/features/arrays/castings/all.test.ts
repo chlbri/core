@@ -1,4 +1,6 @@
-import { castings } from '#core/features/arrays/castings/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const castings = _castings.arrays;
 
 describe('#01 => castings', () => {
   describe('#01 => callable', () => {

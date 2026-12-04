@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/const';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.const;
 
 describe('#01 => typings const', () => {
   test('#01 => matches the const signature', () =>

@@ -1,4 +1,6 @@
-import primitive from '#core/features/objects/castings/primitive';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const primitive = _castings.objects.primitive;
 
 describe('#01 => primitive', () => {
   describe('#01 => callable', () => {

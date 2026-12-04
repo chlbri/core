@@ -1,4 +1,6 @@
-import join from '#core/features/strings/castings/join';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const join = _castings.strings.join;
 
 describe('#01 => join', () => {
   test('#01 => joins with a custom separator', () => {

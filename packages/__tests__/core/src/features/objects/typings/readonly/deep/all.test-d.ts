@@ -1,4 +1,6 @@
-import deep from '#core/features/objects/typings/readonly/deep/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const deep = _typings.objects.readonly.deep;
 
 describe('#01 => typings readonly deep aggregate', () => {
   describe('#01 => callable', () => {

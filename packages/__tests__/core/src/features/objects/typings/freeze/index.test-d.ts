@@ -1,4 +1,6 @@
-import freeze from '#core/features/objects/typings/freeze/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const freeze = _typings.objects.freeze;
 
 describe('#01 => typings freeze', () => {
   test('#01 => makes properties readonly', () =>

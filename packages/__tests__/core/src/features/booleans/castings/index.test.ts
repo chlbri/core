@@ -1,4 +1,6 @@
-import is from '#core/features/booleans/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.booleans.is;
 
 describe('#01 => is', () => {
   test('#01 => true is boolean', () => expect(is(true)).toBe(true));

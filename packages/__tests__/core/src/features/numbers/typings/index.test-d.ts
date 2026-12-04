@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/typings/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.numbers;
 
 test('#01 => main call returns a number', () =>
   expectTypeOf(fn(1)).toEqualTypeOf<number>());

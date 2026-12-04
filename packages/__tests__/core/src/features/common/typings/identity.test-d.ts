@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/identity';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.identity;
 
 describe('#01 => typings identity', () => {
   test('#01 => matches the identity signature', () =>

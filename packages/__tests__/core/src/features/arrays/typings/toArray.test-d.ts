@@ -1,4 +1,6 @@
-import toArray from '#core/features/arrays/typings/toArray';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const toArray = _typings.arrays.toArray;
 
 describe('#01 => typings toArray', () => {
   test('#01 => wraps a string', () =>

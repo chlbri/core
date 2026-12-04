@@ -1,4 +1,6 @@
-import keys from '#core/features/objects/typings/keysOf';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const keys = _typings.objects.keys;
 
 describe('#01 => typings keysOf', () => {
   test('#01 => yields a key array', () =>

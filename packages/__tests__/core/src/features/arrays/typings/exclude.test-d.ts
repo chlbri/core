@@ -1,4 +1,6 @@
-import exclude from '#core/features/arrays/typings/exclude';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const exclude = _typings.arrays.exclude;
 
 describe('#01 => typings exclude', () => {
   test('#01 => removes a matching literal', () =>

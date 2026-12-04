@@ -1,4 +1,6 @@
-import length from '#core/features/arrays/typings/_length';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const length = _typings.arrays._length;
 
 describe('#01 => typings _length', () => {
   test('#01 => length of a three-element tuple', () =>

@@ -1,4 +1,6 @@
-import is from '#core/features/objects/typings/omit/is';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const is = _typings.objects.omit.is;
 
 describe('#01 => typings omit is', () => {
   const check = is({ a: 1, b: 2 }, 'a');

@@ -1,6 +1,8 @@
-import fn from '#core/features/common/castings/defaulted/all';
-import runtime from '#core/features/common/castings/defaulted/runtime';
-import typings from '#core/features/common/castings/defaulted/typings';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.defaulted;
+const runtime = _castings.common.defaulted;
+const typings = _castings.common.defaulted.typings;
 
 describe('#01 => defaulted all', () => {
   test('#01 => is the runtime helper', () => expect(fn).toBe(runtime));

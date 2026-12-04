@@ -1,4 +1,6 @@
-import is from '#core/features/strings/castings/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.strings.is;
 
 describe('#01 => is', () => {
   test('#01 => accepts a string', () => expect(is('abc')).toBe(true));

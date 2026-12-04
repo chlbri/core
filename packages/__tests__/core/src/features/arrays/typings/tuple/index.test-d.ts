@@ -1,4 +1,6 @@
-import tuple from '#core/features/arrays/typings/tuple/index';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const tuple = _typings.arrays.tuple;
 
 describe('#01 => typings tuple', () => {
   test('#01 => captures a tuple', () =>

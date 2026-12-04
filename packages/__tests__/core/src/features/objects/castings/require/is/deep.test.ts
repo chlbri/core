@@ -1,4 +1,6 @@
-import is from '#core/features/objects/castings/require/is/deep';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.objects.require.is.deep;
 
 describe('#01 => require is deep', () => {
   test('#01 => accepts a fully defined object', () =>

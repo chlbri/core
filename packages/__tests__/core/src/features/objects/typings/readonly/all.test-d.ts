@@ -1,4 +1,6 @@
-import readonly from '#core/features/objects/typings/readonly/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const readonly = _typings.objects.readonly;
 
 describe('#01 => typings readonly aggregate', () => {
   describe('#01 => callable', () => {

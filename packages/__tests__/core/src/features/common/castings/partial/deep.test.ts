@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/partial/deep';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.partial.deep;
 
 describe('#01 => partial deep', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

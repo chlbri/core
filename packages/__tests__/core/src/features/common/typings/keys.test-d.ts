@@ -1,5 +1,7 @@
-import type { Keys } from '#core/features/common/types';
-import fn from '#core/features/common/typings/keys';
+import type { Keys } from '@bemedev/core/lib/features/common/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.keys;
 
 type Expected = {
   readonly forceCast: (_?: unknown) => Keys;

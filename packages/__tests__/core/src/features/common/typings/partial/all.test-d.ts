@@ -1,5 +1,7 @@
-import fn from '#core/features/common/typings/partial/all';
-import deep from '#core/features/common/typings/partial/deep';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.partial;
+const deep = _typings.common.partial.deep;
 
 describe('#01 => typings partial all', () => {
   test('#01 => main makes properties optional', () =>

@@ -1,4 +1,6 @@
-import exclude from '#core/features/arrays/castings/exclude';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const exclude = _castings.arrays.exclude;
 
 describe('#01 => exclude', () => {
   const array = [1, 2, 3, 4];

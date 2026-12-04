@@ -1,4 +1,6 @@
-import readonly from '#core/features/objects/castings/readonly/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const readonly = _castings.objects.readonly;
 
 describe('#01 => readonly aggregate', () => {
   describe('#01 => callable', () => {

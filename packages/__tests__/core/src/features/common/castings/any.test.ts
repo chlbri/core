@@ -1,4 +1,6 @@
-import fn from '#core/features/common/castings/any';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.any;
 
 describe('#01 => any cast', () => {
   test('#01 => is a function', () => expect(typeof fn).toBe('function'));

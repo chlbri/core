@@ -1,5 +1,7 @@
-import type { Digit } from '#core/features/numbers/types';
-import { typings } from '#core/features/numbers/typings/all';
+import type { Digit } from '@bemedev/core/lib/features/numbers/types';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const typings = _typings.numbers;
 
 test('#01 => main call returns a number', () =>
   expectTypeOf(typings(1)).toEqualTypeOf<number>());

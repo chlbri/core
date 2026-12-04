@@ -1,4 +1,6 @@
-import has from '#core/features/arrays/castings/length/has';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const has = _castings.arrays._length.has;
 
 describe('#01 => has', () => {
   test('#01 => returns a function', () => expect(typeof has(1)).toBe('function'));

@@ -1,4 +1,6 @@
-import maxAll from '#core/features/strings/castings/length/max/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const maxAll = _castings.strings.length.max;
 
 test('#01 => is returns a boolean', () =>
   expectTypeOf(maxAll.is(3, 'ab')).toEqualTypeOf<boolean>());

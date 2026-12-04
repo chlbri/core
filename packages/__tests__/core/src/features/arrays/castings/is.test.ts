@@ -1,4 +1,6 @@
-import is from '#core/features/arrays/castings/is';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const is = _castings.arrays.is;
 
 describe('#01 => is', () => {
   test('#01 => detects an empty array', () => expect(is([])).toBe(true));

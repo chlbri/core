@@ -1,4 +1,6 @@
-import base from '#core/features/strings/castings/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const base = _castings.strings;
 
 Object.defineProperty(base, 'length', {
   configurable: true,

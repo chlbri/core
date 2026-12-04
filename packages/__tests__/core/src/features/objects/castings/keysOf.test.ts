@@ -1,4 +1,6 @@
-import keys from '#core/features/objects/castings/keysOf';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const keys = _castings.objects.keys;
 
 describe('#01 => keysOf', () => {
   test('#01 => returns an empty array', () => expect(keys({})).toEqual([]));

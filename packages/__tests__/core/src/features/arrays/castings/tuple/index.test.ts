@@ -1,4 +1,6 @@
-import tuple from '#core/features/arrays/castings/tuple/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const tuple = _castings.arrays.tuple;
 
 describe('#01 => tuple', () => {
   test('#01 => keeps the values', () => expect(tuple(1, 2, 3)).toEqual([1, 2, 3]));

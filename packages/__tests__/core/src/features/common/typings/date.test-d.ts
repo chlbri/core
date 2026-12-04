@@ -1,4 +1,6 @@
-import fn from '#core/features/common/typings/date';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.common.date;
 
 type Expected = {
   readonly forceCast: (_?: unknown) => Date;

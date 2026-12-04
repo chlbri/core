@@ -1,4 +1,6 @@
-import reverse from '#core/features/arrays/castings/reverse';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const reverse = _castings.arrays.reverse;
 
 describe('#01 => reverse', () => {
   test('#01 => reverses three values', () =>

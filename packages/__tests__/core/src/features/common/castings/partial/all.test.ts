@@ -1,6 +1,8 @@
-import fn from '#core/features/common/castings/partial/all';
-import deep from '#core/features/common/castings/partial/deep';
-import index from '#core/features/common/castings/partial/index';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const fn = _castings.common.partial;
+const deep = _castings.common.partial.deep;
+const index = _castings.common.partial;
 
 describe('#01 => partial all', () => {
   test('#01 => is the index helper', () => expect(fn).toBe(index));

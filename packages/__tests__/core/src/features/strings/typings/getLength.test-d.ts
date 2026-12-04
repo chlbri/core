@@ -1,4 +1,6 @@
-import getLength from '#core/features/strings/typings/getLength';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const getLength = _typings.strings.getLength;
 
 test('#01 => returns a number', () =>
   expectTypeOf(getLength('abc')).toEqualTypeOf<number>());

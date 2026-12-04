@@ -1,4 +1,6 @@
-import fn from '#core/features/numbers/typings/bigint';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const fn = _typings.numbers.bigint;
 
 test('#01 => main call returns a bigint', () =>
   expectTypeOf(fn(1n)).toEqualTypeOf<bigint>());

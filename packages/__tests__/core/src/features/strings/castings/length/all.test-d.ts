@@ -1,4 +1,6 @@
-import lengthAll from '#core/features/strings/castings/length/all';
+import * as _castings from '@bemedev/core/lib/globals/castings';
+
+const lengthAll = _castings.strings.length;
 
 test('#01 => main returns a number', () =>
   expectTypeOf(lengthAll('abc')).toEqualTypeOf<number>());

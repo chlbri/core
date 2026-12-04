@@ -1,4 +1,6 @@
-import reduce from '#core/features/arrays/typings/reduce/all';
+import * as _typings from '@bemedev/core/lib/globals/typings';
+
+const reduce = _typings.arrays.reduce;
 
 describe('#01 => typings reduce aggregate', () => {
   describe('#01 => callable', () => {
